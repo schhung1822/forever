@@ -1,0 +1,40 @@
+{
+  "id": "bien-xanh",
+  "status": "published",
+  "order": 8,
+  "date": "11/2026",
+  "category": [
+    "Thiên nhiên"
+  ],
+  "partner": "Xanh biển - cát",
+  "technologies": [
+    "Album ảnh cưới",
+    "Đếm ngược ngày cưới",
+    "Bản đồ chỉ đường",
+    "Xác nhận tham dự",
+    "Sổ lời chúc",
+    "Mừng cưới qua mã QR",
+    "Nhạc nền"
+  ],
+  "metrics": [],
+  "ctaUrl": "",
+  "videoUrl": "",
+  "slides": [
+    "/assets/images/templates/bien-xanh-1.webp",
+    "/assets/images/templates/bien-xanh-2.webp",
+    "/assets/images/templates/bien-xanh-3.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Biển Xanh",
+      "summary": "Sóng biển, nắng vàng và bãi cát cho đám cưới bên bờ biển.",
+      "description": "Biển Xanh được thiết kế cho những đám cưới bên bờ biển hoặc các cặp đôi có kỷ niệm gắn với biển. Những lớp sóng xếp tầng, mặt trời dịu và dòng chữ viết tay tạo cảm giác tự do, phóng khoáng.",
+      "details": [
+        "Trang bìa là khung cảnh biển - trời - cát, có thể thay bằng ảnh cưới chụp ở biển của hai bạn.",
+        "Thẻ địa điểm có nút chỉ đường, tiện cho khách ở xa di chuyển tới nơi tổ chức.",
+        "Hợp với beach wedding, destination wedding hoặc tiệc cưới mùa hè."
+      ],
+      "metrics": []
+    }
+  }
+}

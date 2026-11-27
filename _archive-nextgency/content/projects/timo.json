@@ -1,0 +1,48 @@
+{
+  "id": "timo",
+  "status": "published",
+  "order": 20,
+  "date": "01/2025",
+  "category": [
+    "Website & Landing Page"
+  ],
+  "partner": "Timo",
+  "technologies": [
+    "Ladipage",
+    "GA4",
+    "Figma"
+  ],
+  "metrics": [
+    {
+      "value": "Chuyên nghiệp hơn"
+    },
+    {
+      "value": "Tối ưu"
+    },
+    {
+      "value": "Nhanh gọn"
+    }
+  ],
+  "ctaUrl": "",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/portfolio/19.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Website giới thiệu vải may Timo",
+      "summary": "Thiết kế website giới thiệu thương hiệu và danh mục vải may Timo.",
+      "description": "Dự án tập trung xây dựng website giới thiệu thương hiệu vải may Timo, nhằm thể hiện rõ năng lực sản xuất, danh mục sản phẩm và định vị thương hiệu trong ngành dệt may. Website đóng vai trò kênh giới thiệu chính thức cho đối tác, xưởng may và khách hàng doanh nghiệp.",
+      "details": [
+        "Thiết kế website giới thiệu thương hiệu, tập trung vào hình ảnh sản phẩm vải, thông tin chất liệu, ứng dụng và năng lực cung ứng.",
+        "Xây dựng cấu trúc nội dung rõ ràng: giới thiệu thương hiệu, danh mục vải may, ứng dụng thực tế và thông tin liên hệ.",
+        "Thiết kế giao diện trực quan, dễ xem trên cả desktop và mobile, hỗ trợ tốt cho hoạt động giới thiệu và tư vấn bán hàng."
+      ],
+      "metrics": [
+        "Hình ảnh thương hiệu",
+        "Trải nghiệm người dùng",
+        "Thời gian triển khai"
+      ]
+    }
+  }
+}

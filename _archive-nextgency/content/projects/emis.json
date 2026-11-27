@@ -1,0 +1,49 @@
+{
+  "id": "emis",
+  "status": "published",
+  "order": 23,
+  "date": "04/2025",
+  "category": [
+    "Website & Landing Page"
+  ],
+  "partner": "Emis",
+  "technologies": [
+    "Ladipage",
+    "GA4",
+    "Figma"
+  ],
+  "metrics": [
+    {
+      "value": "Thân thiện cho trẻ em"
+    },
+    {
+      "value": "Dễ vận hành"
+    },
+    {
+      "value": "Nhanh gọn"
+    }
+  ],
+  "ctaUrl": "",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/projects/em1.webp",
+    "/assets/images/projects/em2.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Website E-learning Emis English",
+      "summary": "Thiết kế và triển khai website học tập tiếng Anh cho trẻ em.",
+      "description": "Dự án tập trung xây dựng website e-learning cho Emis English nhằm phục vụ nhu cầu học tiếng Anh của trẻ em. Hệ thống được thiết kế thân thiện với trẻ nhỏ, dễ sử dụng cho phụ huynh và hỗ trợ tốt cho hoạt động giảng dạy, học tập trực tuyến.",
+      "details": [
+        "Thiết kế website học tập tiếng Anh cho bé với giao diện trực quan, màu sắc thân thiện và dễ thao tác.",
+        "Xây dựng cấu trúc bài học, khóa học và nội dung học tập phù hợp với từng độ tuổi.",
+        "Thiết lập đo lường GA4 để theo dõi hành vi học tập, hỗ trợ tối ưu trải nghiệm và cải thiện hiệu quả đào tạo."
+      ],
+      "metrics": [
+        "Trải nghiệm học tập",
+        "Khả năng quản trị",
+        "Tốc độ triển khai"
+      ]
+    }
+  }
+}

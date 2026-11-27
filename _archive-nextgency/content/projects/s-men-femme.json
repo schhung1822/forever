@@ -1,0 +1,49 @@
+{
+  "id": "s-men-femme",
+  "status": "published",
+  "order": 19,
+  "date": "07/2025",
+  "category": [
+    "Website & Landing Page"
+  ],
+  "partner": "S-femme x S-men",
+  "technologies": [
+    "Ladipage",
+    "GA4",
+    "Figma"
+  ],
+  "metrics": [
+    {
+      "value": "+21%"
+    },
+    {
+      "value": "-18%"
+    },
+    {
+      "value": "Nhanh gọn"
+    }
+  ],
+  "ctaUrl": "",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/projects/s1.webp",
+    "/assets/images/projects/s2.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Bộ Ladipage S-men & S-femme",
+      "summary": "Thiết kế bộ Ladipage tối ưu chuyển đổi cho sản phẩm chăm sóc cá nhân.",
+      "description": "Dự án tập trung thiết kế và triển khai bộ Ladipage bán hàng cho hai dòng sản phẩm S-men và S-femme. Mục tiêu chính là tối ưu trải nghiệm người dùng, truyền tải rõ lợi ích sản phẩm và tăng tỷ lệ chuyển đổi từ traffic quảng cáo.",
+      "details": [
+        "Cung cấp bộ Ladipage bán hàng chuẩn cấu trúc chuyển đổi, tối ưu cho các chiến dịch Facebook Ads và social commerce.",
+        "Thiết kế giao diện trực quan, phân tách rõ từng dòng sản phẩm S-men và S-femme, đảm bảo thông điệp nhất quán với định vị thương hiệu.",
+        "Thiết lập đo lường GA4 và tối ưu bố cục nội dung theo nguyên tắc “xem nhanh – hiểu rõ – hành động ngay”."
+      ],
+      "metrics": [
+        "Tỷ lệ chuyển đổi",
+        "Chi phí/lead",
+        "Tốc độ triển khai"
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "doan-bac-ninh",
+  "status": "published",
+  "order": 4,
+  "date": "02/2025",
+  "category": [
+    "Website & Landing Page"
+  ],
+  "partner": "Tỉnh Bắc Ninh",
+  "technologies": [
+    "Wordpress",
+    "GA4",
+    "Figma"
+  ],
+  "metrics": [
+    {
+      "value": "+45%"
+    },
+    {
+      "value": "+32%"
+    },
+    {
+      "value": "-20%"
+    }
+  ],
+  "ctaUrl": "https://thanhthieunhibacninh.vn/",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/projects/bn1.webp",
+    "/assets/images/projects/bn2.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Website trung tâm Thanh thiếu nhi tỉnh Bắc Ninh",
+      "summary": "Website thông tin, blog và tuyển dụng cho Trung tâm Thanh thiếu nhi tỉnh Bắc Ninh.",
+      "description": "Dự án xây dựng website chính thức cho Trung tâm Thanh thiếu nhi tỉnh Bắc Ninh với vai trò là kênh thông tin tập trung, phục vụ truyền thông hoạt động, chia sẻ tin tức – bài viết chuyên đề và đăng tải thông tin tuyển dụng. Website được thiết kế theo định hướng rõ ràng, dễ truy cập, phù hợp với nhóm đối tượng thanh thiếu nhi, phụ huynh và cán bộ đoàn thể.",
+      "details": [
+        "Website được triển khai với cấu trúc nội dung dạng blog, cho phép cập nhật tin tức, sự kiện, hoạt động phong trào và các bài viết tuyên truyền một cách linh hoạt, dễ quản trị. Hệ thống phân loại chuyên mục rõ ràng giúp người đọc nhanh chóng tiếp cận thông tin cần thiết.",
+        "Chúng tôi xây dựng chuyên trang tuyển dụng riêng, hỗ trợ đăng tải thông báo tuyển dụng, mô tả vị trí công việc và tiếp nhận hồ sơ online, giúp đơn vị tiết kiệm thời gian và chuẩn hóa quy trình tuyển dụng.",
+        "Giao diện được thiết kế hiện đại, thân thiện, tối ưu trải nghiệm trên cả desktop và thiết bị di động. Đồng thời, hệ thống đo lường cơ bản được tích hợp để theo dõi lượt truy cập, mức độ quan tâm tới các nội dung và phục vụ cho việc cải thiện truyền thông lâu dài."
+      ],
+      "metrics": [
+        "Lượt truy cập hàng tháng",
+        "Thời gian truy cập trung bình",
+        "Tỷ lệ thoát trang"
+      ]
+    }
+  }
+}

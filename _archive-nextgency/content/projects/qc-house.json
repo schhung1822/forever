@@ -1,0 +1,52 @@
+{
+  "id": "qc-house",
+  "status": "published",
+  "order": 26,
+  "date": "02/2026",
+  "category": [
+    "Website & Landing Page"
+  ],
+  "partner": "QC House",
+  "technologies": [
+    "WordPress",
+    "Elementor",
+    "GSAP Animation",
+    "Litespeed Cache"
+  ],
+  "metrics": [
+    {
+      "value": "< 2 giây"
+    },
+    {
+      "value": "> 3 phút"
+    },
+    {
+      "value": "+35%"
+    }
+  ],
+  "ctaUrl": "https://qchouse.vn/",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/projects/qchoue_1.webp",
+    "/assets/images/projects/qchouse_2.webp",
+    "/assets/images/projects/qchouse_3.webp",
+    "/assets/images/projects/qchouse_4.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Website QC House",
+      "summary": "Xây dựng không gian trưng bày dự án trực tuyến và tối ưu phễu khách hàng mảng thiết kế - thi công.",
+      "description": "Dự án tập trung vào việc tạo ra một trải nghiệm thị giác ấn tượng, truyền tải trọn vẹn phong cách thiết kế và năng lực thi công của QC House. Website không chỉ đóng vai trò là một profile điện tử chuyên nghiệp mà còn là một \"showroom trực tuyến\", nơi khách hàng có thể dễ dàng khám phá các không gian sống thực tế, tìm hiểu quy trình làm việc và đăng ký nhận tư vấn chuyên sâu.",
+      "details": [
+        "Giao diện được thiết kế theo phong cách hiện đại, ưu tiên không gian hiển thị hình ảnh (image-centric) để tôn lên vẻ đẹp của các công trình kiến trúc và nội thất. Cấu trúc danh mục dự án được phân chia thông minh theo loại hình (Căn hộ, Nhà phố, Biệt thự) và phong cách thiết kế, giúp khách hàng tiềm năng nhanh chóng tìm thấy nguồn cảm hứng phù hợp với nhu cầu.",
+        "Về mặt kỹ thuật, hệ thống thư viện ảnh (Gallery) độ phân giải cao được tối ưu hóa triệt để bằng định dạng WebP và kỹ thuật Lazy-loading. Điều này đảm bảo tốc độ tải trang cực nhanh và mượt mà trên cả thiết bị di động lẫn máy tính bàn, không làm gián đoạn cảm xúc của người xem.",
+        "Bên cạnh trải nghiệm thị giác, luồng chuyển đổi (Lead Generation) được lồng ghép khéo léo thông qua các nút Call-to-Action tinh tế, hệ thống form nhận báo giá sơ bộ và kết nối trực tiếp với Zalo OA/Hotline. Nhờ cấu trúc chuẩn SEO On-page, website đạt thứ hạng tốt cho các từ khóa ngách về thiết kế nội thất, mang lại nguồn khách hàng tự nhiên ổn định."
+      ],
+      "metrics": [
+        "Tốc độ tải trang (LCP)",
+        "Thời gian trên trang",
+        "Lượt yêu cầu tư vấn"
+      ]
+    }
+  }
+}

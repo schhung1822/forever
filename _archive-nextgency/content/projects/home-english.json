@@ -1,0 +1,50 @@
+{
+  "id": "home-english",
+  "status": "published",
+  "order": 14,
+  "date": "10/2025",
+  "category": [
+    "Website & Landing Page"
+  ],
+  "partner": "Home English",
+  "technologies": [
+    "Wordpress",
+    "GA4",
+    "Meta Pixel"
+  ],
+  "metrics": [
+    {
+      "value": "+27%"
+    },
+    {
+      "value": "+19%"
+    },
+    {
+      "value": "-22%"
+    }
+  ],
+  "ctaUrl": "https://homeenglish.vn/",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/projects/hom1.webp",
+    "/assets/images/projects/hom2.webp",
+    "/assets/images/projects/hom3.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Tối ưu & nâng cấp website Home English",
+      "summary": "Cải thiện trải nghiệm người dùng và hiệu quả chuyển đổi trên nền website cũ.",
+      "description": "Dự án tập trung vào việc chỉnh sửa và nâng cấp website hiện tại của Home English nhằm khắc phục các hạn chế về giao diện, trải nghiệm người dùng và khả năng chuyển đổi. Thay vì xây mới hoàn toàn, chúng tôi tối ưu lại cấu trúc nội dung, luồng điều hướng và các điểm kêu gọi hành động để website vận hành hiệu quả hơn, hỗ trợ tốt cho hoạt động kinh doanh và tư vấn khóa học.",
+      "details": [
+        "Mục tiêu chính của dự án là cải thiện hiệu suất website cũ bằng cách rà soát lại toàn bộ cấu trúc trang, nội dung và hành vi người dùng. Các trang quan trọng được sắp xếp lại theo hành trình tìm hiểu – đăng ký – liên hệ, giúp người dùng dễ dàng tiếp cận thông tin khóa học.",
+        "Website được chỉnh sửa giao diện theo hướng rõ ràng, hiện đại và dễ đọc hơn, đồng thời tối ưu hiển thị trên thiết bị di động. Các yếu tố gây nhiễu hoặc dư thừa trong phiên bản cũ được loại bỏ để giảm số bước thao tác của người dùng.",
+        "Ngoài ra, dự án còn tích hợp và chuẩn hóa hệ thống đo lường bằng GA4 và Meta Pixel, giúp đội ngũ Home English theo dõi chính xác nguồn traffic, hành vi người dùng và hiệu quả các chiến dịch quảng cáo."
+      ],
+      "metrics": [
+        "Thời gian onsite",
+        "Tỷ lệ chuyển đổi",
+        "Tỷ lệ thoát trang"
+      ]
+    }
+  }
+}

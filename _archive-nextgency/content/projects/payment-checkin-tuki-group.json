@@ -1,0 +1,53 @@
+{
+  "id": "payment-checkin-tuki-group",
+  "status": "published",
+  "order": 11,
+  "date": "08/2025",
+  "category": [
+    "Automations & Data"
+  ],
+  "partner": "Tuki Group",
+  "technologies": [
+    "Ladipage",
+    "Automations",
+    "Data",
+    "Email Marketing",
+    "ZBS Zalo"
+  ],
+  "metrics": [
+    {
+      "value": "-50%"
+    },
+    {
+      "value": "100%"
+    },
+    {
+      "value": "-90%"
+    }
+  ],
+  "ctaUrl": "",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/portfolio/35.webp",
+    "/assets/images/portfolio/34.webp",
+    "/assets/images/portfolio/33.webp",
+    "/assets/images/portfolio/32.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Hệ thống thanh toán & check-in sự kiện Tuki Group",
+      "summary": "Hệ thống thanh toán, check-in và tự động hóa truyền thông cho sự kiện của Tuki Group.",
+      "description": "Dự án xây dựng hệ thống phục vụ sự kiện cho Tuki Group, bao gồm thanh toán, quản lý danh sách khách mời và check-in tại sự kiện. Hệ thống được thiết kế nhằm giảm tải vận hành thủ công, đảm bảo quy trình check-in nhanh gọn, chính xác và tạo trải nghiệm chuyên nghiệp cho người tham dự.",
+      "details": [
+        "Chúng tôi triển khai hệ thống check-in tự động sử dụng mã QR cho từng khách tham dự, cho phép kiểm soát danh sách khách, trạng thái thanh toán và lượt check-in theo thời gian thực ngay tại sự kiện.",
+        "Hệ thống email marketing và ZBS Zalo được tích hợp để tự động gửi thông tin xác nhận đăng ký, vé điện tử, thông báo trước – trong – sau sự kiện, giúp duy trì tương tác với khách hàng mà không cần thao tác thủ công.",
+        "Toàn bộ dữ liệu đăng ký, thanh toán và check-in được đồng bộ và quản lý tập trung, tạo nền tảng cho việc thống kê, báo cáo nhanh sau sự kiện và phục vụ các hoạt động chăm sóc, remarketing về sau."
+      ],
+      "metrics": [
+        "Thời gian check-in",
+        "Tỷ lệ gửi thông báo tự động",
+        "Sai sót vận hành"
+      ]
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "srxvietnam",
+  "status": "published",
+  "order": 29,
+  "date": "04/2026",
+  "category": [
+    "Website & Landing Page"
+  ],
+  "partner": "SRX Việt Nam",
+  "technologies": [
+    "Nextjs",
+    "Website",
+    "MySQL",
+    "Affiliate System",
+    "Custom CRM"
+  ],
+  "metrics": [
+    {
+      "value": "> 500"
+    },
+    {
+      "value": "+45%"
+    },
+    {
+      "value": "-15%"
+    }
+  ],
+  "ctaUrl": "https://srx.vn/",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/projects/srx-1.webp",
+    "/assets/images/projects/srx-2.webp",
+    "/assets/images/projects/srx-3.webp",
+    "/assets/images/projects/srx-4.webp",
+    "/assets/images/projects/srx-5.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Website SRX Việt Nam",
+      "summary": "Xây dựng nền tảng E-commerce mỹ phẩm B2C tích hợp hệ thống Affiliate và quản trị CRM.",
+      "description": "Dự án xây dựng một nền tảng bán lẻ mỹ phẩm trực tuyến toàn diện, không chỉ tối ưu hóa trải nghiệm mua sắm (B2C) của khách hàng mà còn cung cấp công cụ quản trị mạnh mẽ cho đội ngũ vận hành. Trọng tâm của hệ thống là sự kết hợp mượt mà giữa cửa hàng trực tuyến, trang blog chia sẻ kiến thức làm đẹp chuyên sâu và mạng lưới tiếp thị liên kết (Affiliate), tạo đà tăng trưởng doanh thu đa kênh.",
+      "details": [
+        "Về mặt Front-end, giao diện được thiết kế tối ưu UI/UX dành riêng cho ngành hàng làm đẹp, làm nổi bật hình ảnh, thành phần sản phẩm và đánh giá thực tế. Luồng xem hàng và thanh toán được tinh gọn tối đa. Đồng thời, chuyên mục Blog được cấu trúc chuẩn SEO, đóng vai trò như một phễu thu hút khách hàng tiềm năng qua các nội dung hướng dẫn chăm sóc da.",
+        "Điểm nhấn kỹ thuật của dự án là việc quy hoạch và triển khai thành công hệ thống Affiliate Marketing. Cấu trúc cơ sở dữ liệu được tối ưu hóa để quản lý khối lượng lớn mã giảm giá, hệ thống banner quảng cáo cho đối tác và tài khoản cộng tác viên. Tính năng phân cấp tài khoản và cập nhật trạng thái người dùng hàng loạt giúp hệ thống tính toán hoa hồng tự động, minh bạch và chính xác.",
+        "Về khía cạnh quản trị, một Admin CRM chuyên biệt được tích hợp sâu vào hệ thống. Ban quản trị có thể dễ dàng kiểm soát tồn kho, quản lý trạng thái đơn hàng, và phân tích hiệu suất bán hàng của từng chiến dịch Affiliate theo thời gian thực, từ đó đưa ra các quyết định vận hành dựa trên dữ liệu chuẩn xác."
+      ],
+      "metrics": [
+        "Cộng tác viên kích hoạt mới",
+        "Tăng trưởng doanh thu Affiliate",
+        "Tỷ lệ bỏ rơi giỏ hàng"
+      ]
+    }
+  }
+}

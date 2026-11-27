@@ -1,0 +1,53 @@
+{
+  "id": "topmus",
+  "status": "published",
+  "order": 27,
+  "date": "03/2026",
+  "category": [
+    "Website & Landing Page"
+  ],
+  "partner": "TOPMUS Entertaiment",
+  "technologies": [
+    "WordPress",
+    "PHP",
+    "Fluent Forms",
+    "REST API/Webhook",
+    "CRM"
+  ],
+  "metrics": [
+    {
+      "value": "100%"
+    },
+    {
+      "value": "< 2 giây"
+    },
+    {
+      "value": "+40 giờ/tháng"
+    }
+  ],
+  "ctaUrl": "https://topmus.vn/",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/projects/topmus1.webp",
+    "/assets/images/projects/topmus2.webp",
+    "/assets/images/projects/topmus3.webp",
+    "/assets/images/projects/topmus4.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Website Topmus",
+      "summary": "Xây dựng hệ thống Middleware tự động hóa đồng bộ dữ liệu ứng tuyển và tích hợp CRM.",
+      "description": "Dự án giải quyết bài toán xử lý khối lượng lớn hồ sơ bằng cách xây dựng một hệ thống kết nối trung gian mạnh mẽ. Chúng tôi tập trung vào việc tự động hóa hoàn toàn luồng dữ liệu từ lúc ứng viên điền form trên website cho đến khi thông tin xuất hiện trên hệ thống quản lý CRM nội bộ, đảm bảo tính liền mạch, bảo mật và khả năng xử lý các tệp tin đính kèm phức tạp.",
+      "details": [
+        "Thách thức chính của dự án là việc xử lý các form ứng tuyển đòi hỏi phải truyền tải dữ liệu đa phương tiện một cách chính xác. Để giải quyết vấn đề này, chúng tôi đã phát triển và tích hợp giải pháp TOPMUS Middleware V2 dưới dạng một plugin WordPress chuyên biệt.",
+        "Hệ thống tận dụng sức mạnh của Fluent Forms để thu thập thông tin trên front-end. Điểm nhấn kỹ thuật cốt lõi là khả năng bắt và xử lý các luồng Webhook, bao gồm việc tái cấu trúc dữ liệu theo chuẩn multipart/form-data để hỗ trợ tải lên các tệp hồ sơ năng lực (CV) một cách mượt mà sang server bên thứ ba.",
+        "Toàn bộ dữ liệu sau khi đi qua lớp Middleware sẽ được tự động đồng bộ về hệ thống CRM bên ngoài theo thời gian thực. Giải pháp này giúp loại bỏ hoàn toàn các thao tác nhập liệu thủ công, tối ưu hóa quy trình làm việc của bộ phận nhân sự và đảm bảo không có bất kỳ hồ sơ tiềm năng nào bị thất lạc."
+      ],
+      "metrics": [
+        "Tự động hóa luồng dữ liệu",
+        "Tốc độ đồng bộ tệp CV",
+        "Tiết kiệm thời gian xử lý"
+      ]
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": "beauty-summit-2025",
+  "status": "published",
+  "order": 2,
+  "date": "02/2025",
+  "category": [
+    "Website & Landing Page",
+    "Automations & Data",
+    "Facebook Ads"
+  ],
+  "partner": "Hana HP Group",
+  "technologies": [
+    "Wordpress",
+    "GA4",
+    "Meta Pixel",
+    "Automations",
+    "Data",
+    "n8n",
+    "Email Marketing",
+    "ZBS Zalo"
+  ],
+  "metrics": [
+    {
+      "value": "+38%"
+    },
+    {
+      "value": "+21%"
+    },
+    {
+      "value": "-18%"
+    }
+  ],
+  "ctaUrl": "https://beautysummit.vn/",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/website&landingpage/beautysummit.webp",
+    "/assets/images/portfolio/12.webp",
+    "/assets/images/portfolio/a%20(9).webp",
+    "/assets/images/portfolio/a%20(10).webp",
+    "/assets/images/portfolio/a%20(11).webp",
+    "/assets/images/portfolio/a%20(12).webp",
+    "/assets/images/portfolio/a%20(13).webp",
+    "/assets/images/portfolio/a%20(14).webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Beauty Summit 2025",
+      "summary": "Hệ sinh thái số toàn diện cho sự kiện ngành làm đẹp.",
+      "description": "Dự án xây dựng hệ sinh thái website và dữ liệu xoay quanh sự kiện Beauty Summit 2025, bao gồm website giới thiệu sự kiện, landing page tạo thiệp mời cá nhân hóa, cổng thanh toán & check-in, nền tảng bình chọn Beauty Awards và hệ thống dataset phục vụ quảng cáo chuyển đổi. Mục tiêu là số hóa toàn bộ hành trình người tham gia từ đăng ký → thanh toán → check-in → bình chọn → remarketing sau sự kiện.",
+      "details": [
+        "Hệ thống website sự kiện đóng vai trò trung tâm, cung cấp thông tin chương trình, diễn giả, gian hàng và vé. Landing page tạo thiệp mời được cá nhân hóa theo từng nhóm khách mời, hỗ trợ chia sẻ nhanh qua Zalo, Facebook và email để lan tỏa sự kiện.",
+        "Cổng thanh toán & check-in được triển khai đồng bộ, cho phép người dùng thanh toán online, sinh mã QR riêng cho từng vé và check-in nhanh tại sự kiện. Dữ liệu check-in được cập nhật theo thời gian thực để phục vụ vận hành và báo cáo.",
+        "Website bình chọn Beauty Awards được xây dựng nhằm tăng tương tác và thu thập dữ liệu người quan tâm. Toàn bộ hành vi (xem trang, đăng ký, thanh toán, check-in, bình chọn) được gom về dataset trung tâm để chạy quảng cáo chuyển đổi, remarketing và phân tích hiệu quả chiến dịch."
+      ],
+      "metrics": [
+        "Tăng trưởng doanh thu",
+        "Tỷ lệ chuyển đổi",
+        "CPA"
+      ]
+    }
+  }
+}

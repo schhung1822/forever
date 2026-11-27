@@ -1,0 +1,40 @@
+{
+  "id": "hoang-gia",
+  "status": "published",
+  "order": 5,
+  "date": "11/2026",
+  "category": [
+    "Sang trọng"
+  ],
+  "partner": "Xanh navy - vàng kim",
+  "technologies": [
+    "Album ảnh cưới",
+    "Đếm ngược ngày cưới",
+    "Bản đồ chỉ đường",
+    "Xác nhận tham dự",
+    "Sổ lời chúc",
+    "Mừng cưới qua mã QR",
+    "Nhạc nền"
+  ],
+  "metrics": [],
+  "ctaUrl": "",
+  "videoUrl": "",
+  "slides": [
+    "/assets/images/templates/hoang-gia-1.webp",
+    "/assets/images/templates/hoang-gia-2.webp",
+    "/assets/images/templates/hoang-gia-3.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Hoàng Gia",
+      "summary": "Nền xanh navy, khung vòm và chữ vàng kim cho tiệc cưới sang trọng buổi tối.",
+      "description": "Hoàng Gia dành cho những tiệc cưới tổ chức tại khách sạn, trung tâm hội nghị. Nền xanh navy sâu, khung vòm mảnh và chữ nghiêng vàng kim tạo nên vẻ lộng lẫy mà vẫn tiết chế.",
+      "details": [
+        "Khung vòm kép cùng những ngôi sao nhỏ gợi không khí một buổi tiệc tối.",
+        "Chữ vàng kim trên nền tối giúp tên cô dâu chú rể nổi bật trên mọi màn hình.",
+        "Hợp với ảnh cưới studio, ảnh chụp đêm hoặc tông màu trầm."
+      ],
+      "metrics": []
+    }
+  }
+}

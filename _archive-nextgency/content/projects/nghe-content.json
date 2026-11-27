@@ -1,0 +1,57 @@
+{
+  "id": "nghe-content",
+  "status": "published",
+  "order": 7,
+  "date": "06/2025",
+  "category": [
+    "Website & Landing Page",
+    "Automations & Data",
+    "Facebook Ads"
+  ],
+  "partner": "Nghề content",
+  "technologies": [
+    "Wordpress",
+    "GA4",
+    "Meta Pixel",
+    "Automations",
+    "Data",
+    "LMS",
+    "Email Marketing"
+  ],
+  "metrics": [
+    {
+      "value": "+38%"
+    },
+    {
+      "value": "+21%"
+    },
+    {
+      "value": "-18%"
+    }
+  ],
+  "ctaUrl": "https://khoahoc.nghecontent.com/",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/portfolio/16.webp",
+    "/assets/images/portfolio/21.webp",
+    "/assets/images/portfolio/22.webp",
+    "/assets/images/portfolio/23.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Website E-learning Nghề Content",
+      "summary": "Website e-learning đào tạo Content viral và cung cấp các dịch vụ hỗ trợ sáng tạo nội dung.",
+      "description": "Dự án tập trung xây dựng nền tảng e-learning cho Nghề Content, vừa là nơi đào tạo chuyên sâu về Content Marketing, vừa là kênh giới thiệu các dịch vụ liên quan như tư vấn, đào tạo và hỗ trợ triển khai nội dung cho doanh nghiệp. Website được thiết kế để dẫn dắt người học từ tìm hiểu → đăng ký khóa học → học tập → sử dụng các dịch vụ mở rộng.",
+      "details": [
+        "Hệ thống e-learning (LMS) được xây dựng đầy đủ các chức năng: bán khóa học, quản lý học viên, phân quyền truy cập bài giảng, theo dõi tiến độ học tập và cấp quyền học tự động sau khi thanh toán.",
+        "Website đồng thời đóng vai trò như một kênh giới thiệu dịch vụ, trình bày rõ các gói đào tạo, mentoring và dịch vụ content cho cá nhân và doanh nghiệp, giúp mở rộng nguồn doanh thu ngoài bán khóa học.",
+        "Toàn bộ hành trình người dùng được đo lường và tự động hóa với GA4, Meta Pixel, email marketing và hệ thống automation, hỗ trợ nuôi dưỡng học viên tiềm năng, nhắc học, upsell khóa học và giới thiệu dịch vụ phù hợp theo từng nhóm người dùng."
+      ],
+      "metrics": [
+        "Tăng trưởng doanh thu",
+        "Tỷ lệ chuyển đổi",
+        "CPA"
+      ]
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "usobebe",
+  "status": "published",
+  "order": 21,
+  "date": "02/2025",
+  "category": [
+    "Website & Landing Page"
+  ],
+  "partner": "Usobebe",
+  "technologies": [
+    "Ladipage",
+    "GA4",
+    "Figma"
+  ],
+  "metrics": [
+    {
+      "value": "Tối ưu"
+    },
+    {
+      "value": "Dễ vận hành"
+    },
+    {
+      "value": "Nhanh gọn"
+    }
+  ],
+  "ctaUrl": "",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/portfolio/14.webp",
+    "/assets/images/portfolio/45.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Website E-commerce Usobebe",
+      "summary": "Thiết kế và triển khai website thương mại điện tử cho thương hiệu Usobebe.",
+      "description": "Dự án tập trung xây dựng website e-commerce cho Usobebe nhằm phục vụ hoạt động bán hàng trực tuyến, giới thiệu sản phẩm và tối ưu trải nghiệm mua sắm trên đa thiết bị. Website được thiết kế hướng đến khả năng mở rộng, dễ quản trị và hỗ trợ tốt cho các chiến dịch marketing.",
+      "details": [
+        "Thiết kế website thương mại điện tử với cấu trúc rõ ràng: trang sản phẩm, danh mục, chi tiết sản phẩm và luồng đặt hàng.",
+        "Tối ưu giao diện mua sắm trên mobile và desktop, giúp người dùng dễ tìm sản phẩm và hoàn tất đơn hàng nhanh chóng.",
+        "Thiết lập đo lường GA4 để theo dõi hành vi mua hàng, phục vụ tối ưu chuyển đổi và các chiến dịch marketing sau này."
+      ],
+      "metrics": [
+        "Trải nghiệm mua sắm",
+        "Khả năng quản trị",
+        "Tốc độ triển khai"
+      ]
+    }
+  }
+}

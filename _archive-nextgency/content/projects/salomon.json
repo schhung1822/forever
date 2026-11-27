@@ -1,0 +1,52 @@
+{
+  "id": "salomon",
+  "status": "published",
+  "order": 30,
+  "date": "03/2026",
+  "category": [
+    "E-Learning Platform & Automation"
+  ],
+  "partner": "Phúc BANI (Phúc GPT)",
+  "technologies": [
+    "WordPress",
+    "MasterStudy LMS",
+    "Digits OTP",
+    "Zalo Business"
+  ],
+  "metrics": [
+    {
+      "value": "+28%"
+    },
+    {
+      "value": "< 1 phút"
+    },
+    {
+      "value": "95%"
+    }
+  ],
+  "ctaUrl": "https://khoahoc.phucgpt.com/",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/projects/bani0.webp",
+    "/assets/images/projects/bani3.webp",
+    "/assets/images/projects/bani2.webp",
+    "/assets/images/projects/bani1.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Website khóa học Phúc BANI",
+      "summary": "Xây dựng hệ thống đào tạo trực tuyến tự động hóa và tối ưu hành trình học tập.",
+      "description": "Dự án xây dựng một nền tảng e-learning toàn diện, không chỉ đóng vai trò là nơi lưu trữ bài giảng chất lượng cao mà còn là một phễu bán hàng tự động. Trọng tâm của hệ thống là xóa bỏ rào cản công nghệ cho học viên, tạo ra một luồng trải nghiệm liền mạch từ lúc tìm hiểu thông tin khóa học, thanh toán, cho đến khi chính thức vào lớp học.",
+      "details": [
+        "Giao diện trang đích (Landing Page) của từng khóa học được thiết kế trực quan, làm nổi bật lộ trình giảng dạy và kết quả đầu ra. Trình phát video bài giảng được cấu hình tối ưu băng thông, đảm bảo tốc độ tải mượt mà, không giật lag và đáp ứng tốt tiêu chuẩn mobile-first cho người dùng học trên điện thoại.",
+        "Nhằm tăng tỷ lệ chuyển đổi và đơn giản hóa bước tạo tài khoản, hệ thống được tích hợp tính năng xác thực đăng nhập bằng số điện thoại thông qua mã OTP. Điều này giúp học viên mới bỏ qua được các bước xác thực qua email rườm rà, truy cập thẳng vào hệ thống quản lý học tập một cách nhanh chóng và bảo mật cao.",
+        "Toàn bộ quy trình từ lúc khách hàng chuyển khoản đến khi vào học được tự động hóa 100%. Ngay khi giao dịch thanh toán thành công, hệ thống webhook sẽ lập tức được kích hoạt để mở khóa nội dung khóa học, đồng thời tự động gửi tin nhắn thông báo xác nhận và hướng dẫn học tập qua Zalo Business Solution (ZBS) trực tiếp đến tài khoản Zalo của học viên."
+      ],
+      "metrics": [
+        "Tỷ lệ chốt sale (CVR)",
+        "Tốc độ cấp quyền học",
+        "Tỷ lệ đăng nhập OTP"
+      ]
+    }
+  }
+}

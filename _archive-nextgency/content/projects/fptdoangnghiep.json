@@ -1,0 +1,53 @@
+{
+  "id": "fptdoangnghiep",
+  "status": "published",
+  "order": 28,
+  "date": "03/2026",
+  "category": [
+    "Website & Landing Page"
+  ],
+  "partner": "Chi nhánh phân phối của FPT Telecom",
+  "technologies": [
+    "WordPress",
+    "Elementor",
+    "RankMath SEO",
+    "Fluent Forms",
+    "Google Analytics 4"
+  ],
+  "metrics": [
+    {
+      "value": "+25%"
+    },
+    {
+      "value": "> 2:30s"
+    },
+    {
+      "value": "95/100"
+    }
+  ],
+  "ctaUrl": "https://fptdoanhnghep.com/",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/projects/fpt1.webp",
+    "/assets/images/projects/fp2.webp",
+    "/assets/images/projects/fpt3.webp",
+    "/assets/images/projects/fpt4.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Website FPT Telecom",
+      "summary": "Tối ưu hóa kênh đăng ký dịch vụ viễn thông và hạ tầng số cho phân khúc khách hàng B2B.",
+      "description": "Dự án tập trung vào việc xây dựng một cổng thông tin chuyên biệt, giúp đơn giản hóa quá trình tiếp cận các dịch vụ phức tạp của FPT Telecom như Internet doanh nghiệp, Chữ ký số, Hóa đơn điện tử và Tổng đài ảo. Chúng tôi tập trung vào việc chuyển đổi các thông số kỹ thuật khô khan thành các gói giải pháp dễ hiểu, giúp chủ doanh nghiệp và bộ phận IT có thể đưa ra quyết định đăng ký nhanh chóng ngay trên website.",
+      "details": [
+        "Website được xây dựng trên nền tảng WordPress tối ưu hóa, sử dụng cấu trúc silo để phân loại rõ ràng các nhóm dịch vụ: Internet cáp quang, Dịch vụ số (FPT CA, iHĐ), và Giải pháp hạ tầng. Điều này giúp tối ưu hóa điểm chất lượng SEO và nâng cao trải nghiệm tìm kiếm thông tin của khách hàng doanh nghiệp.",
+        "Chúng tôi triển khai hệ thống nút kêu gọi hành động (CTA) thông minh và các Form đăng ký nhanh được tích hợp sâu vào từng bài viết dịch vụ. Hệ thống được thiết kế để tự động phân loại yêu cầu của khách hàng (nhu cầu lắp mạng hay nhu cầu mua chữ ký số) trước khi gửi về bộ phận tư vấn, giúp rút ngắn thời gian phản hồi.",
+        "Về kỹ thuật, dự án tập trung tối ưu hóa giao diện di động và tốc độ phản hồi trang để đáp ứng tiêu chuẩn Core Web Vitals của Google. Toàn bộ nội dung được trình bày dưới dạng bảng so sánh thông số và bảng giá minh bạch, giúp tăng tỷ lệ tin tưởng và chuyển đổi từ người truy cập thành khách hàng tiềm năng."
+      ],
+      "metrics": [
+        "Tỷ lệ chuyển đổi Lead",
+        "Thời gian trên trang",
+        "Điểm SEO On-page"
+      ]
+    }
+  }
+}

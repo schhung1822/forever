@@ -1,0 +1,52 @@
+{
+  "id": "payment-checkin-jimto",
+  "status": "published",
+  "order": 12,
+  "date": "09/2025",
+  "category": [
+    "Automations & Data"
+  ],
+  "partner": "Jim Tồ",
+  "technologies": [
+    "Ladipage",
+    "Automations",
+    "Data",
+    "Email Marketing",
+    "ZBS Zalo"
+  ],
+  "metrics": [
+    {
+      "value": "-50%"
+    },
+    {
+      "value": "100%"
+    },
+    {
+      "value": "Đáng kể"
+    }
+  ],
+  "ctaUrl": "",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/projects/jimto1.webp",
+    "/assets/images/projects/jimto2.webp",
+    "/assets/images/projects/jim3.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Hệ thống check-in sự kiện Jimto",
+      "summary": "Hệ thống landing page, check-in và tự động hóa truyền thông cho sự kiện Jimto.",
+      "description": "Dự án xây dựng hệ thống phục vụ sự kiện cho Jimto, bao gồm landing page giới thiệu sự kiện, quản lý đăng ký và giải pháp check-in tại điểm diễn ra. Hệ thống được thiết kế nhằm tối ưu trải nghiệm người tham dự, đồng thời giảm tối đa các thao tác thủ công trong khâu vận hành sự kiện.",
+      "details": [
+        "Chúng tôi triển khai landing page sự kiện trên nền tảng Ladipage, trình bày rõ thông tin chương trình, diễn giả và quyền lợi tham dự, đồng thời tối ưu luồng đăng ký để gia tăng tỷ lệ hoàn tất form.",
+        "Giải pháp check-in tự động bằng mã QR được tích hợp, giúp ban tổ chức kiểm soát danh sách người tham dự, trạng thái đăng ký và check-in nhanh chóng, chính xác ngay tại sự kiện.",
+        "Hệ thống email marketing và ZBS Zalo được thiết lập tự động để gửi thông tin xác nhận, vé điện tử và các thông báo trước – trong – sau sự kiện, giúp duy trì tương tác với khách tham dự mà không cần xử lý thủ công."
+      ],
+      "metrics": [
+        "Thời gian check-in",
+        "Tỷ lệ gửi thông báo tự động",
+        "Giảm tải vận hành thủ công"
+      ]
+    }
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "id": "eac-group",
+  "status": "published",
+  "order": 17,
+  "date": "12/2025",
+  "category": [
+    "Website & Landing Page",
+    "Automations & Data",
+    "Facebook Ads",
+    "CRM"
+  ],
+  "partner": "EAC Group",
+  "technologies": [
+    "Wordpress",
+    "GA4",
+    "Meta Pixel",
+    "Automations",
+    "Data",
+    "E-learning"
+  ],
+  "metrics": [
+    {
+      "value": "-40%"
+    },
+    {
+      "value": "+30%"
+    },
+    {
+      "value": "+25%"
+    }
+  ],
+  "ctaUrl": "",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/projects/CRM_dashboard.webp",
+    "/assets/images/portfolio/a%20(17).webp",
+    "/assets/images/portfolio/a%20(18).webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Hệ thống automation & CRM Dashboard EAC Group",
+      "summary": "Xây dựng hệ thống CRM dashboard và tập trung dữ liệu phục vụ quản lý & ra quyết định.",
+      "description": "Dự án tập trung xây dựng hệ thống automation và CRM dashboard cho EAC Group, giúp tổng hợp toàn bộ dữ liệu kinh doanh, marketing và vận hành về một mối. Giải pháp dựa trên dataset nhằm hỗ trợ đội ngũ quản lý theo dõi hiệu suất, kiểm soát pipeline và đưa ra quyết định dựa trên dữ liệu thời gian thực.",
+      "details": [
+        "Mục tiêu chính của dự án là chuẩn hóa và tập trung dữ liệu từ nhiều nguồn (website, marketing, bán hàng) về một hệ thống CRM dashboard thống nhất, giúp ban lãnh đạo dễ dàng theo dõi và quản lý.",
+        "Hệ thống dataset được xây dựng để lưu trữ và đồng bộ dữ liệu khách hàng, lead, hoạt động bán hàng và hiệu quả marketing. Dữ liệu được cập nhật tự động và hiển thị trực quan trên dashboard.",
+        "Giải pháp automation giúp giảm thao tác thủ công, tự động hóa quy trình cập nhật dữ liệu, báo cáo và theo dõi hiệu suất theo ngày, tuần và tháng."
+      ],
+      "metrics": [
+        "Thời gian tổng hợp báo cáo",
+        "Độ chính xác dữ liệu",
+        "Hiệu suất xử lý dữ liệu"
+      ]
+    }
+  }
+}

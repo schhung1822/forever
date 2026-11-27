@@ -1,0 +1,51 @@
+{
+  "id": "wordplus",
+  "status": "published",
+  "order": 1,
+  "date": "01/2025",
+  "category": [
+    "Website & Landing Page",
+    "Graphic Design & Branding"
+  ],
+  "partner": "Woodplus",
+  "technologies": [
+    "React",
+    "Tailwind",
+    "Figma",
+    "GA4"
+  ],
+  "metrics": [
+    {
+      "value": "+38%"
+    },
+    {
+      "value": "+21%"
+    },
+    {
+      "value": "-18%"
+    }
+  ],
+  "ctaUrl": "https://www.nhadepwoodplus.com/",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/website&landingpage/woodplus.webp",
+    "/assets/images/portfolio/44.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Website WoodPlus",
+      "summary": "Tăng trưởng doanh thu website WoodPlus thông qua tối ưu funnel và remarketing hành vi.",
+      "description": "Dự án Website WoodPlus tập trung tối ưu toàn bộ hành trình mua hàng trên website, từ tiếp cận sản phẩm, trải nghiệm duyệt trang đến quyết định thanh toán và tái mua. Đội ngũ triển khai tập trung xử lý các điểm nghẽn gây rớt đơn, đồng bộ dữ liệu hành vi người dùng và xây dựng nền tảng đo lường giúp WoodPlus tăng trưởng doanh thu bền vững thông qua kênh website.",
+      "details": [
+        "Dự án bắt đầu bằng việc phân tích hành vi người dùng trên website WoodPlus nhằm xác định các điểm rơi khiến khách hàng thoát trang hoặc không hoàn tất mua hàng. Từ đó, nhóm triển khai tái cấu trúc các trang sản phẩm, danh mục và luồng thanh toán để giảm ma sát trong quá trình mua.",
+        "Song song, hệ thống dữ liệu được đồng bộ để phục vụ remarketing theo hành vi như: xem sản phẩm, thêm giỏ nhưng chưa mua và khách hàng đã mua trước đó. Các kịch bản nuôi dưỡng và re-engagement được thiết kế phù hợp với đặc thù sản phẩm nội thất và đồ gia dụng của WordPlus.",
+        "Ngoài ra, website được tối ưu tốc độ tải trang và giao diện người dùng theo nguyên tắc “less click – more clarity”. Các điểm chốt đơn được A/B testing liên tục trong 8 tuần, giúp cải thiện tỷ lệ chuyển đổi và tối ưu chi phí trên mỗi đơn hàng."
+      ],
+      "metrics": [
+        "Tăng trưởng doanh thu",
+        "Tỷ lệ chuyển đổi",
+        "CPA"
+      ]
+    }
+  }
+}

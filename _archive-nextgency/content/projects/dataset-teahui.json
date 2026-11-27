@@ -1,0 +1,49 @@
+{
+  "id": "dataset-teahui",
+  "status": "published",
+  "order": 9,
+  "date": "10/2025",
+  "category": [
+    "Facebook Ads"
+  ],
+  "partner": "Teahui",
+  "technologies": [
+    "Dataset",
+    "Ladipage",
+    "Automations",
+    "Data"
+  ],
+  "metrics": [
+    {
+      "value": "+38%"
+    },
+    {
+      "value": "+21%"
+    },
+    {
+      "value": "-18%"
+    }
+  ],
+  "ctaUrl": "",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/projects/dataset.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Ứng dụng dataset chạy chuyển đổi với Teahui",
+      "summary": "Triển khai dataset và tự động hóa để tối ưu quảng cáo chuyển đổi cho Teahui.",
+      "description": "Dự án tập trung ứng dụng dataset kết hợp nền tảng Smax.ai nhằm cải thiện hiệu quả quảng cáo chuyển đổi cho thương hiệu Teahui. Hệ thống được xây dựng để thu thập, chuẩn hóa và khai thác dữ liệu hành vi khách hàng, từ đó hỗ trợ thuật toán quảng cáo học nhanh hơn và phân phối tới đúng nhóm khách hàng tiềm năng.",
+      "details": [
+        "Chúng tôi triển khai giải pháp dataset để thu thập dữ liệu từ landing page và các điểm chạm marketing, bao gồm hành vi điền form, tương tác và chuyển đổi, giúp tạo nguồn dữ liệu sạch và nhất quán cho các chiến dịch quảng cáo.",
+        "Dataset được kết nối với Smax.ai để tự động phân loại và xử lý dữ liệu khách hàng, đồng thời hỗ trợ phản hồi nhanh cho khách hàng tiềm năng thông qua chatbot, tăng khả năng chốt đơn ngay trong quá trình tư vấn.",
+        "Toàn bộ dữ liệu chuyển đổi được đồng bộ và theo dõi liên tục, tạo nền tảng cho việc tối ưu chiến dịch quảng cáo Facebook theo hướng tập trung vào chất lượng data, giảm chi phí trên mỗi chuyển đổi và nâng cao hiệu quả kinh doanh."
+      ],
+      "metrics": [
+        "Tăng trưởng doanh thu",
+        "Tỷ lệ chuyển đổi",
+        "CPA"
+      ]
+    }
+  }
+}

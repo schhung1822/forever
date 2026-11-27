@@ -1,0 +1,40 @@
+{
+  "id": "la-xanh",
+  "status": "published",
+  "order": 4,
+  "date": "11/2026",
+  "category": [
+    "Thiên nhiên"
+  ],
+  "partner": "Xanh lá - trắng",
+  "technologies": [
+    "Album ảnh cưới",
+    "Đếm ngược ngày cưới",
+    "Bản đồ chỉ đường",
+    "Xác nhận tham dự",
+    "Sổ lời chúc",
+    "Mừng cưới qua mã QR",
+    "Nhạc nền"
+  ],
+  "metrics": [],
+  "ctaUrl": "",
+  "videoUrl": "",
+  "slides": [
+    "/assets/images/templates/la-xanh-1.webp",
+    "/assets/images/templates/la-xanh-2.webp",
+    "/assets/images/templates/la-xanh-3.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Lá Xanh",
+      "summary": "Vòng nguyệt quế xanh mát cho đám cưới sân vườn, ngoài trời.",
+      "description": "Lá Xanh lấy cảm hứng từ những đám cưới sân vườn: vòng lá ôm lấy chữ cái đầu tên hai bạn, tông xanh dịu mắt và chữ viết tay phóng khoáng. Mẫu thiệp mang lại cảm giác trong trẻo, gần gũi thiên nhiên.",
+      "details": [
+        "Vòng lá ở trang bìa có thể thay chữ viết tắt bằng ảnh cưới bo tròn.",
+        "Tông xanh lá - trắng hợp với concept tiệc ngoài trời, rustic, garden wedding.",
+        "Các trang trong dùng thẻ nền trắng giúp thông tin lễ cưới và địa điểm luôn dễ đọc."
+      ],
+      "metrics": []
+    }
+  }
+}

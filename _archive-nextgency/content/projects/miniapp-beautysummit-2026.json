@@ -1,0 +1,52 @@
+{
+  "id": "miniapp-beautysummit-2026",
+  "status": "published",
+  "order": 31,
+  "date": "04/2026",
+  "category": [
+    "Zalo Mini App & Gamification"
+  ],
+  "partner": "Beauty Summit",
+  "technologies": [
+    "Zalo Mini App",
+    "Tailwind CSS",
+    "Zalo OA API",
+    "QR Code System"
+  ],
+  "metrics": [
+    {
+      "value": "+65%"
+    },
+    {
+      "value": "+500%"
+    },
+    {
+      "value": "> 4,000"
+    }
+  ],
+  "ctaUrl": "https://zalo.me/s/3374320125227368636/",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/projects/miniapp-1.webp",
+    "/assets/images/projects/miniapp_2.webp",
+    "/assets/images/projects/miniapp_3.webp",
+    "/assets/images/projects/miniapp_4.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Mini app Beauty Summit 2026",
+      "summary": "Giải pháp tương tác sự kiện qua Zalo Mini App với hệ thống nhiệm vụ tích điểm đổi quà.",
+      "description": "Dự án đem đến làn gió mới cho sự kiện làm đẹp. Bằng hệ thống làm nhiệm vụ tích điểm đổi quà cho những khách mua vé tham dự, mini app không chỉ tăng tương tác mà còn thúc đẩy doanh thu từ các gói vé VIP. Hệ thống tích điểm được thiết kế trực quan, giúp khách hàng dễ dàng tham gia và nhận quà tặng hấp dẫn ngay trên nền tảng Zalo quen thuộc mà không cần tải thêm ứng dụng ngoài.",
+      "details": [
+        "Để đảm bảo trải nghiệm mượt mà tại không gian sự kiện đông người, giao diện mini app được phát triển theo hướng mobile-first. Chúng tôi đặc biệt chú trọng xây dựng hệ thống trang hướng dẫn (User Instruction) rõ ràng, kết hợp UI/UX tối ưu giúp người dùng mọi lứa tuổi dễ dàng nắm bắt luồng thao tác tham gia sự kiện.",
+        "Luồng tính năng cốt lõi xoay quanh các nhiệm vụ tương tác thực tế (Gamification): người tham dự thực hiện quét mã QR check-in tại các gian hàng và nhấn quan tâm Zalo Official Account (OA) của ban tổ chức để tích lũy điểm thưởng. Các tác vụ này giúp số hóa toàn bộ hành trình trải nghiệm, biến mỗi bước chân của khách mời thành một điểm chạm đo lường được.",
+        "Điểm số sau khi tích lũy có thể sử dụng để quy đổi thành các phần quà hiện vật hoặc ưu đãi nâng cấp hạng vé VIP. Nhờ tận dụng hệ sinh thái Zalo, giải pháp này không chỉ đẩy mạnh không khí sôi động tại hiện trường mà còn giúp ban tổ chức tự động thu thập lượng lớn data người dùng chất lượng để tiếp tục chăm sóc (Remarketing) qua kênh Zalo OA sau khi sự kiện kết thúc."
+      ],
+      "metrics": [
+        "Tương tác sự kiện",
+        "Lượt Follow Zalo OA",
+        "Lượt quét QR Check-in"
+      ]
+    }
+  }
+}

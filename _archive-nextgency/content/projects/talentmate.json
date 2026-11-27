@@ -1,0 +1,49 @@
+{
+  "id": "talentmate",
+  "status": "published",
+  "order": 8,
+  "date": "11/2025",
+  "category": [
+    "Graphic Design & Branding"
+  ],
+  "partner": "Talentmate",
+  "technologies": [
+    "Figma"
+  ],
+  "metrics": [
+    {
+      "value": "100%"
+    },
+    {
+      "value": "Cao"
+    },
+    {
+      "value": "Tốt"
+    }
+  ],
+  "ctaUrl": "",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/projects/tlm1.webp",
+    "/assets/images/projects/tlm2.webp",
+    "/assets/images/projects/tlm3.webp",
+    "/assets/images/projects/tlm4.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Website tìm việc Talentmate",
+      "summary": "Thiết kế website nền tảng tìm việc và tuyển dụng cho Talentmate.",
+      "description": "Dự án tập trung thiết kế giao diện website cho Talentmate – nền tảng kết nối nhà tuyển dụng và ứng viên. Website được xây dựng với mục tiêu thể hiện rõ giá trị sản phẩm, tạo trải nghiệm trực quan, dễ sử dụng và truyền tải hình ảnh thương hiệu chuyên nghiệp trong lĩnh vực nhân sự – tuyển dụng.",
+      "details": [
+        "Chúng tôi thiết kế giao diện tổng thể cho website tìm việc, bao gồm trang chủ, trang danh sách việc làm, chi tiết việc làm, giới thiệu doanh nghiệp và các trang thông tin hỗ trợ, đảm bảo luồng trải nghiệm rõ ràng cho cả ứng viên và nhà tuyển dụng.",
+        "UI/UX được xây dựng theo hướng hiện đại, tối giản, tập trung vào khả năng tìm kiếm – lọc công việc nhanh chóng, giúp người dùng dễ tiếp cận vị trí phù hợp chỉ sau vài thao tác.",
+        "Toàn bộ hệ thống giao diện được thiết kế trên Figma với đầy đủ component và guideline, giúp đội ngũ phát triển dễ dàng triển khai website và mở rộng tính năng trong tương lai."
+      ],
+      "metrics": [
+        "Hoàn thiện bộ giao diện",
+        "Tỷ lệ hài lòng khách hàng",
+        "Khả năng mở rộng thiết kế"
+      ]
+    }
+  }
+}

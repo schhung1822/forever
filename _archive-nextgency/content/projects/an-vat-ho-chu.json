@@ -1,0 +1,49 @@
+{
+  "id": "an-vat-ho-chu",
+  "status": "published",
+  "order": 10,
+  "date": "12/2025",
+  "category": [
+    "Facebook Ads"
+  ],
+  "partner": "Ăn vặt họ Chu",
+  "technologies": [
+    "Dataset",
+    "Ladipage",
+    "Automations",
+    "Data"
+  ],
+  "metrics": [
+    {
+      "value": "+38%"
+    },
+    {
+      "value": "+95%"
+    },
+    {
+      "value": "-10%"
+    }
+  ],
+  "ctaUrl": "",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/projects/dataset.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Ứng dụng dataset chạy chuyển đổi với Ăn vặt họ Chu",
+      "summary": "Triển khai dataset và tích hợp POS để tối ưu quảng cáo chuyển đổi cho Ăn vặt họ Chu.",
+      "description": "Dự án tập trung ứng dụng dataset kết hợp tích hợp hệ thống POS nhằm đồng bộ dữ liệu bán hàng online – offline cho thương hiệu Ăn vặt họ Chu. Mục tiêu chính là tạo nguồn dữ liệu chuyển đổi chính xác, giúp các chiến dịch quảng cáo Facebook hoạt động hiệu quả hơn và phản ánh đúng doanh thu thực tế.",
+      "details": [
+        "Chúng tôi xây dựng hệ thống dataset thu thập dữ liệu từ landing page và các điểm chạm marketing, bao gồm hành vi điền form, đặt hàng và tương tác, tạo nền tảng dữ liệu sạch cho các chiến dịch quảng cáo chuyển đổi.",
+        "Hệ thống POS được tích hợp để đồng bộ trạng thái đơn hàng và doanh thu thực, đảm bảo dữ liệu chuyển đổi được ghi nhận chính xác, hạn chế sai lệch giữa số liệu quảng cáo và bán hàng thực tế.",
+        "Toàn bộ dữ liệu online – offline được hợp nhất và theo dõi tập trung, giúp đội ngũ marketing tối ưu quảng cáo dựa trên doanh thu thật, đồng thời giảm chi phí trên mỗi chuyển đổi và nâng cao hiệu quả vận hành."
+      ],
+      "metrics": [
+        "Tăng trưởng doanh thu",
+        "Tỷ lệ ghi nhận chuyển đổi chính xác",
+        "CPA"
+      ]
+    }
+  }
+}

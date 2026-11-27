@@ -1,0 +1,52 @@
+{
+  "id": "hoang-minh-logistic",
+  "status": "published",
+  "order": 32,
+  "date": "07/2026",
+  "category": [
+    "Website & Landing Page"
+  ],
+  "partner": "Hoàng Minh Logistics",
+  "technologies": [
+    "Website",
+    "Responsive Design",
+    "UI/UX",
+    "SEO"
+  ],
+  "metrics": [
+    {
+      "value": "< 2 giây"
+    },
+    {
+      "value": "> 3 phút"
+    },
+    {
+      "value": "+35%"
+    }
+  ],
+  "ctaUrl": "https://hoangminhlogistics.com/",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/projects/hm1.webp",
+    "/assets/images/projects/hm2.webp",
+    "/assets/images/projects/hm3.webp",
+    "/assets/images/projects/hm4.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Web Hoàng Minh Logistic",
+      "summary": "Thiết kế website doanh nghiệp chuyên nghiệp cho hệ thống logistics chính ngạch Trung Quốc - Việt Nam.",
+      "description": "Dự án xây dựng website doanh nghiệp toàn diện cho Hoàng Minh Logistics, giới thiệu rõ năng lực vận chuyển chính ngạch Trung Quốc - Việt Nam, mạng lưới đối tác, hệ thống dịch vụ và quy trình hợp tác. Giao diện sử dụng nhất quán nhận diện xanh navy - đỏ của thương hiệu, giúp doanh nghiệp truyền tải hình ảnh uy tín, chuyên nghiệp và tạo thuận lợi cho khách hàng gửi yêu cầu tư vấn.",
+      "details": [
+        "Cấu trúc nội dung được tổ chức theo hành trình tìm hiểu của khách hàng, từ tổng quan doanh nghiệp, nhóm dịch vụ vận chuyển - kho bãi - hải quan đến quy trình tiếp nhận, báo giá, ký kết và giao hàng. Các nút tư vấn được bố trí rõ ràng để rút ngắn đường dẫn từ nhu cầu đến liên hệ.",
+        "Mạng lưới đối tác và quy mô vận hành được trực quan hóa bằng bản đồ, số liệu nổi bật và các khu vực nội dung dễ quét. Cách trình bày này giúp khách hàng nhanh chóng nắm được tuyến kết nối, năng lực xử lý hàng hóa và mức độ phủ dịch vụ của Hoàng Minh Logistics.",
+        "Website được tối ưu responsive trên desktop, tablet và mobile, đồng thời xây dựng khu vực tin tức để doanh nghiệp chủ động cập nhật thông tin ngành. Giao diện ưu tiên tốc độ, khả năng đọc và cấu trúc thân thiện với SEO nhằm hỗ trợ phát triển kênh tìm kiếm dài hạn."
+      ],
+      "metrics": [
+        "Đối tác cung cấp",
+        "Mặt hàng",
+        "Ngành hàng nổi bật"
+      ]
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "ladipage-topmus",
+  "status": "published",
+  "order": 33,
+  "date": "08/2026",
+  "category": [
+    "Website & Landing Page"
+  ],
+  "partner": "Topmus Entertainment",
+  "technologies": [
+    "Ladipage",
+    "Responsive Design",
+    "UI/UX",
+    "Conversion Optimization"
+  ],
+  "metrics": [
+    {
+      "value": "< 2 giây"
+    },
+    {
+      "value": "> +500%"
+    },
+    {
+      "value": "+300%"
+    }
+  ],
+  "ctaUrl": "https://dangkynpc.topmus.vn/",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/projects/ladi-topmus1.webp",
+    "/assets/images/projects/ladi-topmus2.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Ladipage Topmus",
+      "summary": "Landing page tuyển dụng NPC Live Creator nổi bật, responsive và tối ưu hành trình ứng tuyển.",
+      "description": "Dự án thiết kế landing page tuyển dụng cho Topmus Entertainment, tập trung thu hút ứng viên NPC Live Creator bằng phong cách visual neon hiện đại và bám sát nhận diện thương hiệu. Nội dung được xây dựng theo một hành trình thuyết phục rõ ràng, từ giới thiệu cơ hội, quyền lợi và thu nhập đến lời kêu gọi ứng tuyển trực tiếp.",
+      "details": [
+        "Phần hero sử dụng hình ảnh chủ đạo giàu năng lượng, làm nổi bật thông điệp tuyển dụng và CTA ngay trong màn hình đầu tiên. Bố cục từng section được phân cấp rõ ràng để ứng viên dễ dàng nắm bắt quyền lợi, lộ trình phát triển và môi trường làm việc tại Topmus.",
+        "Trải nghiệm mobile được ưu tiên với giao diện responsive, CTA dễ nhìn và biểu mẫu gọn gàng. Các thao tác quan trọng được tinh giản để người dùng trẻ có thể đọc thông tin và hoàn tất đăng ký nhanh trên điện thoại.",
+        "Landing page được tối ưu cho mục tiêu chuyển đổi ứng tuyển và khả năng kết hợp với các chiến dịch quảng cáo. Màu sắc, hiệu ứng và nội dung hành động được đồng bộ để duy trì cảm xúc thương hiệu xuyên suốt nhưng vẫn đảm bảo tốc độ và tính dễ sử dụng."
+      ],
+      "metrics": [
+        "Nhà sáng tạo đồng hành",
+        "Thu nhập ổn định mỗi tháng",
+        "Thị trường triển khai"
+      ]
+    }
+  }
+}

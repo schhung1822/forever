@@ -1,0 +1,40 @@
+{
+  "id": "seoul",
+  "status": "published",
+  "order": 7,
+  "date": "11/2026",
+  "category": [
+    "Tối giản"
+  ],
+  "partner": "Kem - cam đào",
+  "technologies": [
+    "Album ảnh cưới",
+    "Đếm ngược ngày cưới",
+    "Bản đồ chỉ đường",
+    "Xác nhận tham dự",
+    "Sổ lời chúc",
+    "Mừng cưới qua mã QR",
+    "Nhạc nền"
+  ],
+  "metrics": [],
+  "ctaUrl": "",
+  "videoUrl": "",
+  "slides": [
+    "/assets/images/templates/seoul-1.webp",
+    "/assets/images/templates/seoul-2.webp",
+    "/assets/images/templates/seoul-3.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Seoul",
+      "summary": "Phong cách Hàn Quốc với khung vòm cam đào và bố cục tối giản, trong trẻo.",
+      "description": "Seoul mang phong cách thiệp cưới Hàn Quốc đang được các cặp đôi trẻ yêu thích: khung vòm lớn, tông kem - cam đào nhẹ nhàng và chữ nhỏ thanh mảnh. Thiệp tạo cảm giác bình yên như một buổi chiều nắng.",
+      "details": [
+        "Khung vòm lớn ở trang bìa là vị trí đặt ảnh cưới đẹp nhất của hai bạn.",
+        "Ngày cưới trình bày theo kiểu Hàn (năm . tháng . ngày) - có thể đổi lại theo ý bạn.",
+        "Tông màu ấm, dịu mắt, hợp với ảnh cưới phong cách tự nhiên, film."
+      ],
+      "metrics": []
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "id": "be-yeu",
+  "status": "published",
+  "order": 9,
+  "date": "11/2026",
+  "category": [
+    "Sinh nhật"
+  ],
+  "partner": "Xanh dương - vàng",
+  "technologies": [
+    "Album ảnh của bé",
+    "Đếm ngược ngày tiệc",
+    "Bản đồ chỉ đường",
+    "Xác nhận tham dự",
+    "Sổ lời chúc",
+    "Nhạc nền"
+  ],
+  "metrics": [],
+  "ctaUrl": "",
+  "videoUrl": "",
+  "slides": [
+    "/assets/images/templates/be-yeu-1.webp",
+    "/assets/images/templates/be-yeu-2.webp",
+    "/assets/images/templates/be-yeu-3.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Bé Yêu",
+      "summary": "Thiệp mời sinh nhật, thôi nôi rực rỡ bóng bay và dây cờ cho bé.",
+      "description": "Không chỉ có thiệp cưới, Forever còn làm thiệp mời online cho tiệc sinh nhật và thôi nôi của bé. Mẫu Bé Yêu dùng tông xanh dương - vàng tươi vui với bóng bay, dây cờ và số tuổi thật to ở trung tâm.",
+      "details": [
+        "Số tuổi, tên bé và lời mời của bố mẹ đều chỉnh sửa được theo từng bữa tiệc.",
+        "Album ảnh giúp lưu lại những khoảnh khắc lớn lên của bé để chia sẻ với ông bà, cô chú.",
+        "Khách mời xác nhận tham dự ngay trên thiệp giúp bố mẹ chủ động chuẩn bị bàn tiệc."
+      ],
+      "metrics": []
+    }
+  }
+}

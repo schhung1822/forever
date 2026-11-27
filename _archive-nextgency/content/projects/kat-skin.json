@@ -1,0 +1,50 @@
+{
+  "id": "kat-skin",
+  "status": "published",
+  "order": 3,
+  "date": "06/2025",
+  "category": [
+    "Website & Landing Page"
+  ],
+  "partner": "Thủy Kat Skin",
+  "technologies": [
+    "Wordpress",
+    "GA4",
+    "Figma"
+  ],
+  "metrics": [
+    {
+      "value": "+38%"
+    },
+    {
+      "value": "+21%"
+    },
+    {
+      "value": "-18%"
+    }
+  ],
+  "ctaUrl": "https://katskin.vn/",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/portfolio/13.webp",
+    "/assets/images/portfolio/37.webp",
+    "/assets/images/portfolio/38.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Website Kat Skin",
+      "summary": "Website e-commerce & giới thiệu thương hiệu mỹ phẩm Kat Skin.",
+      "description": "Dự án tập trung xây dựng website e-commerce kết hợp website giới thiệu thương hiệu Kat Skin, nhằm thể hiện hình ảnh chuyên nghiệp, tăng độ tin cậy và thúc đẩy chuyển đổi bán hàng online. Hệ thống được thiết kế xoay quanh trải nghiệm người dùng, giúp khách hàng dễ dàng tìm hiểu sản phẩm, liệu trình và thực hiện mua sắm chỉ với vài thao tác.",
+      "details": [
+        "Website được xây dựng theo hướng e-commerce, tích hợp đầy đủ các tính năng bán hàng: danh mục sản phẩm, biến thể, giỏ hàng, thanh toán và quản lý đơn hàng. Nội dung và bố cục được tối ưu để vừa giới thiệu câu chuyện thương hiệu, vừa dẫn dắt hành vi mua sắm tự nhiên.",
+        "Chúng tôi tái cấu trúc UI/UX theo tiêu chí “rõ ràng – dễ dùng – thuyết phục”, tối ưu luồng truy cập từ trang giới thiệu sản phẩm đến trang đặt hàng, đồng thời cải thiện tốc độ tải trang trên cả desktop và mobile.",
+        "Hệ thống đo lường được triển khai ngay từ đầu với GA4, theo dõi các hành vi quan trọng như xem sản phẩm, thêm vào giỏ và hoàn tất mua hàng, tạo nền tảng dữ liệu cho các chiến dịch quảng cáo và tối ưu chuyển đổi trong các giai đoạn tiếp theo."
+      ],
+      "metrics": [
+        "Tăng trưởng doanh thu",
+        "Tỷ lệ chuyển đổi",
+        "CPA"
+      ]
+    }
+  }
+}

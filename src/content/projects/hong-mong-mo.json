@@ -1,0 +1,40 @@
+{
+  "id": "hong-mong-mo",
+  "status": "published",
+  "order": 1,
+  "date": "11/2026",
+  "category": [
+    "Lãng mạn"
+  ],
+  "partner": "Hồng pastel",
+  "technologies": [
+    "Album ảnh cưới",
+    "Đếm ngược ngày cưới",
+    "Bản đồ chỉ đường",
+    "Xác nhận tham dự",
+    "Sổ lời chúc",
+    "Mừng cưới qua mã QR",
+    "Nhạc nền"
+  ],
+  "metrics": [],
+  "ctaUrl": "",
+  "videoUrl": "",
+  "slides": [
+    "/assets/images/templates/hong-mong-mo-1.webp",
+    "/assets/images/templates/hong-mong-mo-2.webp",
+    "/assets/images/templates/hong-mong-mo-3.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Hồng Mộng Mơ",
+      "summary": "Thiệp cưới tông hồng pastel với hoa lá vẽ tay, ngọt ngào và nữ tính.",
+      "description": "Hồng Mộng Mơ dành cho những cặp đôi yêu sự nhẹ nhàng. Nền hồng pastel, cụm hoa vẽ tay ở hai góc và tên cô dâu chú rể viết tay nổi bật ở trung tâm tạo cảm giác như một tấm thiệp giấy được nâng niu, nhưng mở ra chỉ bằng một đường link.",
+      "details": [
+        "Trang bìa đặt tên hai bạn trong khung tròn mềm mại, phía dưới là ngày cưới trình bày theo kiểu thiệp truyền thống để khách nhìn là nhớ.",
+        "Trang lịch đánh dấu ngày cưới bằng trái tim, kèm bộ đếm ngược và thẻ địa điểm có nút chỉ đường mở thẳng Google Maps.",
+        "Cuối thiệp là album ảnh, phần xác nhận tham dự và mã QR mừng cưới - khách ở xa vẫn gửi được lời chúc trọn vẹn."
+      ],
+      "metrics": []
+    }
+  }
+}

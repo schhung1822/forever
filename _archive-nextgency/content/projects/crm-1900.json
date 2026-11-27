@@ -1,0 +1,53 @@
+{
+  "id": "crm-1900",
+  "status": "published",
+  "order": 13,
+  "date": "09/2025",
+  "category": [
+    "Automations & Data",
+    "Facebook Ads",
+    "CRM"
+  ],
+  "partner": "1900 Hair Salon",
+  "technologies": [
+    "Ladipage",
+    "Automations",
+    "Data",
+    "CRM"
+  ],
+  "metrics": [
+    {
+      "value": "+25%"
+    },
+    {
+      "value": "+32%"
+    },
+    {
+      "value": "-40%"
+    }
+  ],
+  "ctaUrl": "",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/portfolio/29.webp",
+    "/assets/images/portfolio/28.webp",
+    "/assets/images/portfolio/30.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Hệ thống CRM & xác nhận đánh giá tại quầy với 1900 Hair Salon",
+      "summary": "Chuẩn hóa dữ liệu khách hàng và tăng hiệu quả chốt sale tại điểm bán.",
+      "description": "Dự án tập trung xây dựng hệ thống Dataset và CRM nhằm chuẩn hóa toàn bộ dữ liệu khách hàng, lịch sử mua hàng và hành vi tương tác, giúp đội ngũ Sales khai thác dữ liệu hiệu quả hơn trong quá trình tư vấn và chăm sóc khách hàng. Giải pháp giúp Sales nắm rõ thông tin khách hàng ngay tại quầy, rút ngắn thời gian tư vấn, tăng tỷ lệ chốt đơn và nâng cao trải nghiệm dịch vụ.",
+      "details": [
+        "Mục tiêu chính của dự án là tạo ra một kho dữ liệu khách hàng tập trung (Dataset), đồng bộ dữ liệu từ nhiều nguồn như website, landing page, form đăng ký, và tương tác tại cửa hàng. Từ đó giúp đội ngũ Sales có cái nhìn đầy đủ về chân dung và giá trị vòng đời của từng khách hàng.",
+        "Hệ thống CRM được thiết kế xoay quanh hành trình làm việc thực tế của Sales tại quầy, bao gồm: xác nhận thông tin khách hàng, ghi nhận đánh giá dịch vụ, theo dõi lịch sử mua hàng và gợi ý chăm sóc lại. Mọi thao tác đều được tối giản để phù hợp với môi trường bán lẻ tốc độ cao.",
+        "Ngoài ra, dữ liệu từ CRM được sử dụng để phân nhóm khách hàng theo tần suất mua, giá trị đơn hàng và mức độ trung thành, giúp Sales và quản lý chủ động triển khai các chương trình upsell, cross-sell và tái kích hoạt khách hàng hiệu quả."
+      ],
+      "metrics": [
+        "Tỷ lệ chốt sale tại quầy",
+        "Khách hàng quay lại",
+        "Thời gian xử lý thông tin"
+      ]
+    }
+  }
+}

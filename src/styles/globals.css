@@ -1,0 +1,176 @@
+/* Global styles for smooth page transitions */
+
+/* Ensure smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Prevent scroll during transition */
+body.transition-active {
+    overflow: hidden;
+    position: fixed;
+    width: 100%;
+    height: 100%;
+}
+
+/* Hardware acceleration for smooth transitions */
+.page-transition,
+.content-overlay {
+    will-change: transform, opacity;
+    backface-visibility: hidden;
+    -webkit-backface-visibility: hidden;
+    transform: translateZ(0);
+    -webkit-transform: translateZ(0);
+}
+
+/* Optimize rendering performance */
+.page-transition {
+    contain: layout style paint;
+}
+
+/* Ensure crisp images during animation */
+.page-transition img {
+    image-rendering: crisp-edges;
+    transform: translateZ(0);
+    -webkit-transform: translateZ(0);
+}
+
+/* Mobile optimizations */
+@media (max-width: 768px) {
+    /* Faster transitions on mobile for better UX */
+    .page-transition {
+        transition-duration: 0.25s;
+    }
+
+    /* Reduce animation complexity on mobile */
+    .page-transition img {
+        animation-duration: 0.4s;
+    }
+}
+
+/* Accessibility - Reduced motion support */
+@media (prefers-reduced-motion: reduce) {
+    .page-transition {
+        transition: none !important;
+        animation: none !important;
+    }
+
+    .page-transition img {
+        animation: none !important;
+    }
+
+    .content-overlay {
+        transition: none !important;
+    }
+
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+/* Dark mode support (if needed) */
+@media (prefers-color-scheme: dark) {
+    .page-transition {
+        background: #1a1a1a;
+    }
+
+    .content-overlay {
+        background: rgba(26, 26, 26, 1);
+    }
+}
+
+/* Ensure no layout shifts during transitions */
+.page-content {
+    position: relative;
+}
+
+/* Prevent flash of unstyled content */
+.page-content > * {
+    opacity: 1;
+    transform: translateZ(0);
+    -webkit-transform: translateZ(0);
+}
+
+/* Smooth hover effects for navigation */
+a {
+    transition: all 0.2s ease-in-out;
+}
+
+/* Optimize for touch devices */
+@media (hover: none) and (pointer: coarse) {
+    .page-transition {
+        transition-duration: 0.25s;
+    }
+
+    /* Disable hover effects on touch devices */
+    a:hover {
+        transition: none;
+    }
+}
+
+/* Ensure consistent typography during transitions */
+* {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* Prevent content jumping during load */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Utility classes for developers */
+.transition-none {
+    transition: none !important;
+}
+
+.transition-fast {
+    transition-duration: 0.15s !important;
+}
+
+.transition-slow {
+    transition-duration: 0.5s !important;
+}
+/* Nền thumbnail dự án (ProjectThumbBackdrop) */
+.project-backdrop-track {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    will-change: transform;
+    animation-duration: var(--project-backdrop-duration);
+    animation-delay: var(--project-backdrop-delay);
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+}
+
+.project-backdrop-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.project-backdrop-up {
+    animation-name: project-backdrop-up;
+}
+
+.project-backdrop-down {
+    animation-name: project-backdrop-down;
+}
+
+/* Track gồm 3 bản sao cách nhau 12px: dịch đúng một bản sao = 33.3333% + 4px. */
+@keyframes project-backdrop-up {
+    from { transform: translate3d(0, 0, 0); }
+    to { transform: translate3d(0, calc(-33.3333% - 4px), 0); }
+}
+
+@keyframes project-backdrop-down {
+    from { transform: translate3d(0, calc(-33.3333% - 4px), 0); }
+    to { transform: translate3d(0, 0, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .project-backdrop-track {
+        animation-play-state: paused;
+    }
+}

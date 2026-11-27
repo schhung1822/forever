@@ -1,0 +1,48 @@
+{
+  "id": "safiman",
+  "status": "published",
+  "order": 24,
+  "date": "10/2025",
+  "category": [
+    "Website & Landing Page"
+  ],
+  "partner": "Safiman",
+  "technologies": [
+    "Ladipage",
+    "GA4",
+    "Figma"
+  ],
+  "metrics": [
+    {
+      "value": "Mượt mà"
+    },
+    {
+      "value": "+21%"
+    },
+    {
+      "value": "Nhanh gọn"
+    }
+  ],
+  "ctaUrl": "",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/test.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Website E-commerce Safiman",
+      "summary": "Thiết kế và triển khai website thương mại điện tử cho thương hiệu Safiman.",
+      "description": "Dự án tập trung xây dựng website thương mại điện tử cho Safiman nhằm giới thiệu sản phẩm, hỗ trợ bán hàng trực tuyến và tối ưu trải nghiệm mua sắm trên đa thiết bị. Website được thiết kế hiện đại, dễ sử dụng và tối ưu cho các chiến dịch quảng cáo online.",
+      "details": [
+        "Thiết kế website thương mại điện tử với giao diện trực quan, cấu trúc rõ ràng, tối ưu trải nghiệm mua sắm trên mobile và desktop.",
+        "Xây dựng hệ thống trang sản phẩm, giỏ hàng và luồng đặt hàng đơn giản nhằm tăng tỷ lệ chuyển đổi.",
+        "Thiết lập đo lường GA4 để theo dõi hành vi người dùng, phục vụ tối ưu nội dung và hiệu quả kinh doanh."
+      ],
+      "metrics": [
+        "Trải nghiệm mua sắm",
+        "Tỷ lệ chuyển đổi",
+        "Tốc độ triển khai"
+      ]
+    }
+  }
+}

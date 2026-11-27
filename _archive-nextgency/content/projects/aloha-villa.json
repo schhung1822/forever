@@ -1,0 +1,50 @@
+{
+  "id": "aloha-villa",
+  "status": "published",
+  "order": 5,
+  "date": "05/2025",
+  "category": [
+    "Website & Landing Page"
+  ],
+  "partner": "Aloha Villa",
+  "technologies": [
+    "Wordpress",
+    "GA4",
+    "Meta Pixel",
+    "Automations",
+    "Data"
+  ],
+  "metrics": [
+    {
+      "value": "+42%"
+    },
+    {
+      "value": "+27%"
+    },
+    {
+      "value": "-19%"
+    }
+  ],
+  "ctaUrl": "https://aloha.vn/",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/portfolio/18.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Website Aloha Villa",
+      "summary": "Website giới thiệu, blog và đặt phòng cho khu nghỉ dưỡng Aloha Villa.",
+      "description": "Dự án tập trung xây dựng website giới thiệu Aloha Villa với mục tiêu nâng cao hình ảnh thương hiệu, truyền tải trải nghiệm nghỉ dưỡng và thúc đẩy nhu cầu đặt phòng trực tuyến. Website đóng vai trò là kênh thông tin chính thức, nơi khách hàng có thể khám phá không gian villa, tiện ích, dịch vụ và dễ dàng đưa ra quyết định đặt phòng.",
+      "details": [
+        "Website được thiết kế theo phong cách nghỉ dưỡng cao cấp, tập trung vào hình ảnh và trải nghiệm thị giác, giúp khách hàng cảm nhận được không gian, tiện ích và giá trị khác biệt của Aloha Villa ngay từ lần truy cập đầu tiên.",
+        "Chúng tôi xây dựng hệ thống blog chia sẻ kinh nghiệm du lịch, gợi ý lịch trình và thông tin điểm đến, góp phần tăng giá trị nội dung, cải thiện SEO và thu hút lượng truy cập tự nhiên ổn định.",
+        "Chức năng đặt phòng được tích hợp trực tiếp trên website, cho phép khách hàng kiểm tra thông tin phòng, thời gian lưu trú và gửi yêu cầu đặt phòng nhanh chóng. Đồng thời, hệ thống đo lường hành vi được triển khai để theo dõi lượt xem phòng, tương tác và nhu cầu đặt phòng, tạo nền tảng cho các hoạt động marketing và tối ưu chuyển đổi về sau."
+      ],
+      "metrics": [
+        "Lượt truy cập website",
+        "Tỷ lệ gửi yêu cầu đặt phòng",
+        "Tỷ lệ thoát trang"
+      ]
+    }
+  }
+}

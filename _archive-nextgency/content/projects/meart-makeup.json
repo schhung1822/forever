@@ -1,0 +1,54 @@
+{
+  "id": "meart-makeup",
+  "status": "published",
+  "order": 16,
+  "date": "12/2025",
+  "category": [
+    "Website & Landing Page",
+    "Automations & Data",
+    "Facebook Ads"
+  ],
+  "partner": "Hiền Mew",
+  "technologies": [
+    "Wordpress",
+    "GA4",
+    "Meta Pixel",
+    "Automations",
+    "Data",
+    "E-learning"
+  ],
+  "metrics": [
+    {
+      "value": "+26%"
+    },
+    {
+      "value": "+22%"
+    },
+    {
+      "value": "-15%"
+    }
+  ],
+  "ctaUrl": "https://khoahoc.mewartmakeup.vn/",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/portfolio/40.webp",
+    "/assets/images/portfolio/41.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Website E-learning Meart Makeup",
+      "summary": "Xây dựng nền tảng đào tạo trực tuyến và hệ thống dữ liệu phục vụ tăng trưởng học viên.",
+      "description": "Dự án tập trung xây dựng website E-learning cho Meart Makeup, đồng thời triển khai hệ thống dataset nhằm quản lý học viên, khóa học và hành vi học tập một cách tập trung. Giải pháp giúp thương hiệu vận hành đào tạo online hiệu quả, chuẩn hóa dữ liệu và có nền tảng mở rộng các hoạt động marketing – bán khóa học trong dài hạn.",
+      "details": [
+        "Mục tiêu chính của dự án là xây dựng nền tảng E-learning chuyên nghiệp, dễ sử dụng cho học viên và đội ngũ vận hành, đồng thời chuẩn hóa dữ liệu học viên và khóa học để phục vụ quản lý và phân tích.",
+        "Website được phát triển trên nền tảng WordPress tích hợp hệ thống E-learning, cho phép quản lý khóa học, bài giảng, học viên, tiến trình học và kết quả học tập. Dataset được thiết kế để lưu trữ thông tin đăng ký, lịch sử học và hành vi truy cập.",
+        "Hệ thống được tích hợp GA4 và Meta Pixel nhằm theo dõi hiệu quả marketing, đồng thời hỗ trợ các luồng automation để phục vụ email thông báo, chăm sóc học viên và remarketing dựa trên dữ liệu."
+      ],
+      "metrics": [
+        "Tỷ lệ đăng ký khóa học",
+        "Tỷ lệ hoàn thành khóa học",
+        "Chi phí/đăng ký"
+      ]
+    }
+  }
+}

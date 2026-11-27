@@ -1,0 +1,40 @@
+{
+  "id": "song-hy",
+  "status": "published",
+  "order": 3,
+  "date": "11/2026",
+  "category": [
+    "Truyền thống"
+  ],
+  "partner": "Đỏ - vàng kim",
+  "technologies": [
+    "Album ảnh cưới",
+    "Đếm ngược ngày cưới",
+    "Bản đồ chỉ đường",
+    "Xác nhận tham dự",
+    "Sổ lời chúc",
+    "Mừng cưới qua mã QR",
+    "Nhạc nền"
+  ],
+  "metrics": [],
+  "ctaUrl": "",
+  "videoUrl": "",
+  "slides": [
+    "/assets/images/templates/song-hy-1.webp",
+    "/assets/images/templates/song-hy-2.webp",
+    "/assets/images/templates/song-hy-3.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Song Hỷ Đỏ",
+      "summary": "Sắc đỏ may mắn cùng chữ Hỷ vàng kim, đậm nét cưới truyền thống Việt Nam.",
+      "description": "Song Hỷ Đỏ giữ trọn tinh thần thiệp cưới truyền thống: nền đỏ thắm, chữ song hỷ và hoạ tiết vàng kim. Mẫu thiệp được ông bà, bố mẹ hai bên yêu thích vì trang trọng và đúng lễ nghi, nhưng vẫn đủ hiện đại để gửi qua Zalo, Messenger.",
+      "details": [
+        "Chữ Hỷ lớn ở đầu thiệp cùng khung viền vàng kim tạo cảm giác trang trọng ngay từ màn hình đầu tiên.",
+        "Ngày - tháng - năm được tách thành ba ô riêng, dễ đọc với cả khách lớn tuổi.",
+        "Có thể bổ sung phần thông tin hai họ, lễ vu quy và lễ thành hôn ở hai địa điểm khác nhau."
+      ],
+      "metrics": []
+    }
+  }
+}

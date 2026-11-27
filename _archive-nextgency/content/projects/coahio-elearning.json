@@ -1,0 +1,53 @@
+{
+  "id": "coahio-elearning",
+  "status": "published",
+  "order": 15,
+  "date": "10/2025",
+  "category": [
+    "Website & Landing Page",
+    "Automations & Data",
+    "Facebook Ads"
+  ],
+  "partner": "Coahio",
+  "technologies": [
+    "Wordpress",
+    "GA4",
+    "Meta Pixel",
+    "Automations",
+    "Data",
+    "LMS"
+  ],
+  "metrics": [
+    {
+      "value": "+24%"
+    },
+    {
+      "value": "+19%"
+    },
+    {
+      "value": "-17%"
+    }
+  ],
+  "ctaUrl": "https://khoahoc.coahio.vn/",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/portfolio/39.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Website E-learning Coahio",
+      "summary": "Xây dựng nền tảng E-learning và chuẩn hóa dữ liệu phục vụ tăng trưởng dài hạn.",
+      "description": "Dự án tập trung xây dựng website E-learning cho Coahio, kết hợp triển khai hệ thống dataset nhằm quản lý học viên, khóa học và hành vi học tập một cách tập trung. Giải pháp giúp Coahio không chỉ vận hành nền tảng đào tạo trực tuyến ổn định mà còn có dữ liệu rõ ràng để tối ưu marketing, bán khóa học và chăm sóc học viên sau đào tạo.",
+      "details": [
+        "Mục tiêu chính của dự án là xây dựng nền tảng E-learning dễ sử dụng cho cả học viên và đội ngũ vận hành, đồng thời chuẩn hóa dữ liệu người dùng, khóa học và tiến trình học tập để phục vụ phân tích và mở rộng quy mô.",
+        "Website được phát triển trên nền tảng WordPress tích hợp hệ thống LMS, cho phép quản lý khóa học, bài giảng, học viên và trạng thái học tập. Dataset được thiết kế để thu thập và lưu trữ thông tin đăng ký, lịch sử học, hành vi truy cập và kết quả học tập.",
+        "Ngoài ra, dự án còn tích hợp GA4 và Meta Pixel để theo dõi hiệu quả marketing, đồng thời kết nối các luồng automation nhằm hỗ trợ email thông báo, nhắc học và remarketing dựa trên dữ liệu học viên."
+      ],
+      "metrics": [
+        "Tỷ lệ hoàn thành khóa học",
+        "Tỷ lệ đăng ký khóa học",
+        "Chi phí/đăng ký"
+      ]
+    }
+  }
+}

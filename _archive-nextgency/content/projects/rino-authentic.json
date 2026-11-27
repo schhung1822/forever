@@ -1,0 +1,52 @@
+{
+  "id": "rino-authentic",
+  "status": "published",
+  "order": 6,
+  "date": "04/2025",
+  "category": [
+    "Website & Landing Page",
+    "Automations & Data",
+    "Facebook Ads"
+  ],
+  "partner": "Nextgen",
+  "technologies": [
+    "Wordpress",
+    "GA4",
+    "Meta Pixel",
+    "Automations",
+    "Data"
+  ],
+  "metrics": [
+    {
+      "value": "+38%"
+    },
+    {
+      "value": "+21%"
+    },
+    {
+      "value": "-18%"
+    }
+  ],
+  "ctaUrl": "https://rino.com.vn/",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/test.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Website E-commerce Rino Authentic",
+      "summary": "Website e-commerce bán thời trang nam với định hướng thương hiệu rõ ràng và tối ưu chuyển đổi.",
+      "description": "Dự án tập trung xây dựng website e-commerce cho thương hiệu thời trang nam Rino Authentic, đóng vai trò là kênh bán hàng trung tâm và nền tảng phát triển thương hiệu dài hạn. Website được thiết kế nhằm thể hiện phong cách nam tính, hiện đại, đồng thời tối ưu trải nghiệm mua sắm để gia tăng tỷ lệ chuyển đổi và giá trị đơn hàng.",
+      "details": [
+        "Website được triển khai theo mô hình e-commerce hoàn chỉnh, bao gồm danh mục sản phẩm, bộ lọc theo size – màu – kiểu dáng, giỏ hàng và thanh toán. Nội dung sản phẩm được chuẩn hóa để vừa truyền tải giá trị thương hiệu, vừa hỗ trợ quyết định mua nhanh chóng.",
+        "Chúng tôi tối ưu UI/UX theo hành vi mua sắm của khách hàng thời trang nam, rút ngắn luồng từ xem sản phẩm đến đặt hàng, đồng thời đảm bảo hiển thị tốt trên thiết bị di động – nơi chiếm phần lớn lưu lượng truy cập.",
+        "Hệ thống đo lường và dữ liệu được tích hợp ngay từ đầu với GA4 và Meta Pixel, theo dõi đầy đủ các hành vi như xem sản phẩm, thêm vào giỏ và hoàn tất thanh toán. Đây là nền tảng để triển khai các chiến dịch quảng cáo chuyển đổi, remarketing và tối ưu hiệu quả kinh doanh trong các giai đoạn tiếp theo."
+      ],
+      "metrics": [
+        "Tăng trưởng doanh thu",
+        "Tỷ lệ chuyển đổi",
+        "CPA"
+      ]
+    }
+  }
+}

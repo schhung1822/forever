@@ -1,0 +1,48 @@
+{
+  "id": "the-thao-pharma",
+  "status": "published",
+  "order": 18,
+  "date": "01/2025",
+  "category": [
+    "Automations & Data"
+  ],
+  "partner": "Thế Thảo Pharma",
+  "technologies": [
+    "Larkbasse",
+    "Automations",
+    "Data"
+  ],
+  "metrics": [
+    {
+      "value": "-35%"
+    },
+    {
+      "value": "+28%"
+    },
+    {
+      "value": "+40%"
+    }
+  ],
+  "ctaUrl": "",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/projects/HRM.avif"
+  ],
+  "content": {
+    "vi": {
+      "name": "Hệ thống Lark base quản lý CV & nhân viên",
+      "summary": "Chuẩn hóa quy trình tuyển dụng và quản lý nhân sự trên Lark Base.",
+      "description": "Dự án tập trung xây dựng hệ thống Lark Base phục vụ quản lý nhân sự và tuyển dụng cho Thế Thảo Pharma. Giải pháp giúp tập trung toàn bộ dữ liệu CV, ứng viên và nhân sự hiện tại vào một nền tảng duy nhất, đồng thời tự động hóa các khâu sàng lọc, đặt lịch và gửi email phỏng vấn.",
+      "details": [
+        "Cung cấp template Lark Base quản lý CV và hồ sơ ứng viên, cho phép phân loại theo vị trí, trạng thái tuyển dụng và nguồn ứng viên.",
+        "Thiết kế bảng quản lý lịch hẹn phỏng vấn, liên kết trực tiếp với từng ứng viên và nhân sự phụ trách, giúp theo dõi tiến trình tuyển dụng rõ ràng.",
+        "Xây dựng template email phỏng vấn tự động, hỗ trợ gửi thư mời phỏng vấn, xác nhận lịch và cập nhật trạng thái cho ứng viên nhanh chóng."
+      ],
+      "metrics": [
+        "Thời gian xử lý hồ sơ",
+        "Tỷ lệ phản hồi ứng viên",
+        "Độ minh bạch quy trình"
+      ]
+    }
+  }
+}

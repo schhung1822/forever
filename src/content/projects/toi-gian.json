@@ -1,0 +1,40 @@
+{
+  "id": "toi-gian",
+  "status": "published",
+  "order": 2,
+  "date": "11/2026",
+  "category": [
+    "Tối giản"
+  ],
+  "partner": "Trắng - be",
+  "technologies": [
+    "Album ảnh cưới",
+    "Đếm ngược ngày cưới",
+    "Bản đồ chỉ đường",
+    "Xác nhận tham dự",
+    "Sổ lời chúc",
+    "Mừng cưới qua mã QR",
+    "Nhạc nền"
+  ],
+  "metrics": [],
+  "ctaUrl": "",
+  "videoUrl": "",
+  "slides": [
+    "/assets/images/templates/toi-gian-1.webp",
+    "/assets/images/templates/toi-gian-2.webp",
+    "/assets/images/templates/toi-gian-3.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Tối Giản Thanh Lịch",
+      "summary": "Nền trắng, chữ serif mảnh và monogram tên viết tắt - tinh tế, không bao giờ lỗi mốt.",
+      "description": "Tối Giản Thanh Lịch lược bỏ mọi chi tiết thừa để tên hai bạn và ngày cưới trở thành tâm điểm. Bố cục nhiều khoảng trắng, chữ serif mảnh và monogram hai chữ cái đầu tên mang lại vẻ sang trọng kiểu tạp chí.",
+      "details": [
+        "Monogram chữ cái đầu tên cô dâu chú rể được đặt trong khung vòm màu be - có thể thay bằng ảnh cưới của hai bạn.",
+        "Toàn bộ thiệp chỉ dùng hai màu nên ảnh cưới màu hay đen trắng đặt vào đều hài hoà.",
+        "Phù hợp với tiệc cưới phong cách hiện đại, tiệc thân mật hoặc cặp đôi thích sự kín đáo."
+      ],
+      "metrics": []
+    }
+  }
+}

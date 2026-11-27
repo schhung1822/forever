@@ -1,0 +1,50 @@
+{
+  "id": "nocti",
+  "status": "published",
+  "order": 22,
+  "date": "03/2025",
+  "category": [
+    "Website & Landing Page"
+  ],
+  "partner": "Nocti",
+  "technologies": [
+    "Ladipage",
+    "GA4",
+    "Figma"
+  ],
+  "metrics": [
+    {
+      "value": "Tối ưu"
+    },
+    {
+      "value": "Dễ vận hành"
+    },
+    {
+      "value": "Nhanh gọn"
+    }
+  ],
+  "ctaUrl": "",
+  "videoUrl": "/assets/images/website&landingpage/video.mp4",
+  "slides": [
+    "/assets/images/projects/noc1.webp",
+    "/assets/images/projects/noc2.webp",
+    "/assets/images/projects/noc3.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Website E-commerce Nocti",
+      "summary": "Thiết kế và triển khai website thương mại điện tử cho thương hiệu Nocti.",
+      "description": "Dự án tập trung xây dựng website e-commerce cho Nocti nhằm phục vụ hoạt động bán hàng trực tuyến, giới thiệu sản phẩm và phát triển kênh online bền vững. Website được thiết kế tối ưu trải nghiệm người dùng, hỗ trợ đầy đủ hành trình mua hàng từ xem sản phẩm đến đặt đơn.",
+      "details": [
+        "Thiết kế website thương mại điện tử với cấu trúc đầy đủ: danh mục sản phẩm, trang chi tiết sản phẩm và luồng đặt hàng.",
+        "Tối ưu giao diện mua sắm trên mobile và desktop, giúp khách hàng dễ dàng lựa chọn sản phẩm và hoàn tất thanh toán.",
+        "Thiết lập đo lường GA4 để theo dõi hành vi người dùng, hỗ trợ tối ưu chuyển đổi và các chiến dịch marketing."
+      ],
+      "metrics": [
+        "Trải nghiệm mua sắm",
+        "Khả năng quản trị",
+        "Tốc độ triển khai"
+      ]
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "thuoc-phim",
+  "status": "published",
+  "order": 6,
+  "date": "11/2026",
+  "category": [
+    "Độc đáo"
+  ],
+  "partner": "Nâu - cam",
+  "technologies": [
+    "Album ảnh cưới",
+    "Đếm ngược ngày cưới",
+    "Bản đồ chỉ đường",
+    "Xác nhận tham dự",
+    "Sổ lời chúc",
+    "Mừng cưới qua mã QR",
+    "Nhạc nền"
+  ],
+  "metrics": [],
+  "ctaUrl": "",
+  "videoUrl": "",
+  "slides": [
+    "/assets/images/templates/thuoc-phim-1.webp",
+    "/assets/images/templates/thuoc-phim-2.webp",
+    "/assets/images/templates/thuoc-phim-3.webp"
+  ],
+  "content": {
+    "vi": {
+      "name": "Thước Phim Tình Yêu",
+      "summary": "Thiệp cưới kiểu poster phim và vé xem phim - kể chuyện tình theo cách rất riêng.",
+      "description": "Thước Phim Tình Yêu biến lời mời cưới thành một tấm poster phim: tên phim là chuyện tình của hai bạn, khách mời nhận \"vé\" với ngày giờ và hạng ghế VIP. Mẫu thiệp dành cho cặp đôi cá tính, muốn khách vừa mở thiệp đã bật cười thích thú.",
+      "details": [
+        "Trang bìa thiết kế như poster phim đang chiếu, kèm điểm đánh giá và dải phim trang trí.",
+        "Tấm vé mời hiển thị ngày giờ, địa điểm - có thể hiện tên riêng của từng khách mời.",
+        "Phần album trình bày như các cảnh phim, phù hợp để kể hành trình yêu của hai bạn theo dòng thời gian."
+      ],
+      "metrics": []
+    }
+  }
+}
