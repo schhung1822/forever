@@ -21,6 +21,7 @@ export default {
         callNow: 'Gọi ngay',
         facebook: 'Fanpage',
         tiktok: 'TikTok',
+        instagram: 'Instagram',
         threads: 'Threads',
         hotline: 'Hotline',
         email: 'Email',
@@ -125,6 +126,7 @@ export default {
         messengerDescription: 'Phản hồi nhanh nhất - gửi ảnh, chọn mẫu ngay trong khung chat.',
         facebookDescription: 'Theo dõi mẫu thiệp mới và ưu đãi trên fanpage.',
         tiktokDescription: 'Xem video các mẫu thiệp cưới online trên TikTok.',
+        instagramDescription: 'Ngắm ảnh các mẫu thiệp mới trên Instagram.',
         threadsDescription: 'Theo dõi Forever trên Threads.',
         zaloDescription: 'Trao đổi và nhận bản thiệp nháp qua Zalo.',
         phoneDescription: 'Gọi trực tiếp để được tư vấn.',
@@ -502,6 +504,9 @@ export default {
             notFoundDescription: 'Mẫu thiệp bạn tìm không tồn tại hoặc đã được cập nhật.',
             backToList: 'Quay lại kho mẫu thiệp',
             backShort: 'Kho mẫu thiệp',
+            // Đứng trước tên mẫu trong thẻ <title>, tiêu đề H1 và chú thích ảnh ("Mẫu thiệp cưới online Hồng Mộng Mơ")
+            namePrefix: 'Mẫu thiệp cưới online',
+            namePrefixOther: 'Mẫu thiệp mời online', // mẫu không phải thiệp cưới: sinh nhật, thôi nôi...
             previous: 'Trước',
             next: 'Sau',
             slide: 'Màn hình {{index}}',

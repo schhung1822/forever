@@ -24,12 +24,12 @@ export const CONTACT = {
     facebook: 'https://www.facebook.com/thiepcuoionline.forever',
     messenger: 'https://m.me/thiepcuoionline.forever',
     tiktok: 'https://www.tiktok.com/@thiepcuoionline.forever',
-    threads: 'https://www.threads.com/@thiepcuoionline.forever',
+    threads: 'https://www.threads.com/@thiepcuoi.forever',
+    instagram: 'https://www.instagram.com/thiepcuoi.forever/',
+    email: 'thiepcuoiforever.contact@gmail.com',
     // TODO: bổ sung khi có - để trống thì không hiển thị
     phone: '',        // ví dụ: '0912 345 678'
     zalo: '',         // ví dụ: 'https://zalo.me/0912345678'
-    email: '',        // ví dụ: 'hello@tenmien.vn'
-    instagram: '',
     address: 'Hà Nội, Việt Nam'
 };
 

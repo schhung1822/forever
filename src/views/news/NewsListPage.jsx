@@ -9,8 +9,6 @@ import { Link, useI18n } from '../../i18n';
 import { ArticleCard, NewsMeta, NewsThumbnail, PillLabel } from '../../components/news/NewsParts.jsx';
 import { newsPath, toDate } from '../../components/news/newsUtils.js';
 import ConsultationSection from '../../components/ConsultationSection.jsx';
-import ServicesSection from '../../components/ServicesSection.jsx';
-import HomeClientsPartnersSection from '../../components/home/HomeClientsPartnersSection.jsx';
 
 const PAGE_SIZE = 9;
 const ALL = 'all';
@@ -101,6 +99,9 @@ const NewsListPage = ({ items }) => {
                         <h1 className="mt-3 font-display text-[34px] font-bold leading-[1.1] text-ink sm:text-[44px] lg:text-[64px]">
                             {t('news.list.title')}
                         </h1>
+                        <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-ink/60 lg:text-[17px]">
+                            {t('news.list.subtitle')}
+                        </p>
                     </div>
 
                     <div className="relative w-full lg:w-[360px]">
@@ -195,9 +196,7 @@ const NewsListPage = ({ items }) => {
                 )}
             </section>
 
-            <HomeClientsPartnersSection />
-            <ConsultationSection />
-            <ServicesSection />
+            <ConsultationSection idPrefix="news" />
         </div>
     );
 };

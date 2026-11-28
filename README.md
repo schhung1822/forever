@@ -32,9 +32,10 @@ Biến môi trường: xem `.env.example` (sao chép thành `.env.local`).
 | Muốn sửa | File |
 |---|---|
 | Chữ trên website, **bảng giá**, câu hỏi thường gặp, cam kết | `src/i18n/translations/wedding.js` |
-| Số điện thoại, Zalo, email, link fanpage / TikTok / Threads | `src/data/site.js` (để trống mục nào thì giao diện tự ẩn mục đó) |
+| Số điện thoại, Zalo, email, link fanpage / TikTok / Instagram / Threads | `src/data/site.js` (để trống mục nào thì giao diện tự ẩn mục đó) |
 | Mẫu thiệp, bài viết | Trang `/admin`, hoặc file trong `src/content/` |
-| Tiêu đề / mô tả SEO từng trang | `src/views/seo-configs.js` |
+| Tiêu đề / mô tả SEO từng trang, tên trong breadcrumb | `src/views/seo-configs.js` |
+| Mã xác minh Google Search Console / Bing | `GOOGLE_SITE_VERIFICATION`, `BING_SITE_VERIFICATION` (xem `.env.example`) |
 | Màu thương hiệu, font | `tailwind.config.js` (màu `brand`, `ink`), `src/lib/fonts.js` |
 | Logo, favicon, ảnh chia sẻ | `public/assets/images/brand/` |
 

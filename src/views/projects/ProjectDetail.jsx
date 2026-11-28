@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import { Check, ChevronLeft, ChevronRight, ExternalLink, Sparkles } from 'lucide-react';
 import { Link, useI18n } from '../../i18n';
-import { getProjectCategories } from '../../data/projectsData';
+import { getProjectCategories, isWeddingTemplate } from '../../data/projectsData';
 import { useProject, useProjects } from '../../hooks/useProjects';
 import { CONTACT } from '../../data/site';
 import { openOrderPopup } from '../../utils/orderPopup';
@@ -34,6 +34,8 @@ const ProjectDetail = ({ slug }) => {
 
     const slides = template.slides || [];
     const categories = getProjectCategories(template);
+    // "Mẫu thiệp cưới online" (hoặc "Mẫu thiệp mời online" với mẫu sinh nhật, thôi nôi...)
+    const namePrefix = t(isWeddingTemplate(template) ? 'projects.detail.namePrefix' : 'projects.detail.namePrefixOther');
     const features = template.technologies || [];
     const metrics = (template.metrics || []).filter((metric) => metric.value || metric.label);
     const related = allTemplates.filter((item) => item.id !== template.id).slice(0, 4);
@@ -67,7 +69,7 @@ const ProjectDetail = ({ slug }) => {
                                 <TiltedCard
                                     key={slides[activeSlide]}
                                     imageSrc={slides[activeSlide]}
-                                    altText={`${template.name} - ${t('projects.detail.slide', { index: activeSlide + 1 })}`}
+                                    altText={`${namePrefix} ${template.name} - ${t('projects.detail.slide', { index: activeSlide + 1 })}`}
                                     containerWidth="100%"
                                     containerHeight={540}
                                     imageWidth={300}
@@ -123,7 +125,13 @@ const ProjectDetail = ({ slug }) => {
                                     <span key={item} className="rounded-full bg-brand-100 px-3.5 py-1 text-[12px] font-semibold text-brand-700">{item}</span>
                                 ))}
                             </div>
-                            <h1 className="mt-4 font-display text-[34px] font-bold leading-[1.15] text-ink lg:text-[48px]">{template.name}</h1>
+                            {/* H1 đọc liền là "Mẫu thiệp cưới online <tên mẫu>": dòng nhỏ phía trên mang từ khoá, tên mẫu vẫn là chữ lớn */}
+                            <h1 className="mt-4 font-display text-[34px] font-bold leading-[1.15] text-ink lg:text-[48px]">
+                                <span className="mb-1.5 block font-sans text-[13px] font-semibold uppercase tracking-[0.16em] text-brand-600 lg:text-[14px]">
+                                    {namePrefix}{' '}
+                                </span>
+                                {template.name}
+                            </h1>
                             <p className="mt-3 text-[16px] leading-relaxed text-ink-soft lg:text-[18px]">{template.summary}</p>
 
                             <div className="mt-7 flex flex-wrap gap-3">

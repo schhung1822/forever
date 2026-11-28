@@ -10,10 +10,12 @@ import {
     generateArticleSchema,
     generateBreadcrumbSchema,
     generateFaqSchema,
+    generateItemListSchema,
+    generateServiceSchema,
     organizationSchema,
     websiteSchema
 } from '../components/SEO/schemas.js';
-import {translate, translateList} from '../i18n/translate.js';
+import {translateList} from '../i18n/translate.js';
 
 /** `route` là một object cấu hình SEO trong seo-configs.js (hoặc getNewsSeo / getTemplateSeo). */
 export const buildMetadata = (route) => {
@@ -78,15 +80,29 @@ export const buildNoindexMetadata = ({title, description}) => ({
 /** Câu hỏi thường gặp (dùng chung cho trang chủ và trang bảng giá). */
 const faqSchema = () => generateFaqSchema(translateList('home.faq.items'));
 
+/** Dịch vụ chính của Forever (trang chủ). Chưa khai báo giá: bảng giá hiện là nội dung mẫu. */
+const serviceSchema = () =>
+    generateServiceSchema({
+        serviceName: 'Thiết kế thiệp cưới online',
+        serviceType: 'Thiệp cưới online',
+        description: SITE.description,
+        url: '/'
+    });
+
+/** Tên ngắn của trang trong breadcrumb (không lấy thẻ <title> vì có kèm tên thương hiệu). */
+const crumbName = (route) => route.breadcrumb || route.headline || route.title;
+
+const homeCrumb = () => ({name: seoConfigs.home.breadcrumb, url: '/'});
+
 /** Structured data (JSON-LD) của một route. */
 export const buildSchemas = (route) => {
     // Bài viết
     if (route.type === 'article' && route.headline) {
         return [
             generateBreadcrumbSchema([
-                {name: translate('common.home'), url: '/'},
-                {name: translate('nav.news'), url: seoConfigs.news.path},
-                {name: route.headline, url: route.path}
+                homeCrumb(),
+                {name: seoConfigs.news.breadcrumb, url: seoConfigs.news.path},
+                {name: crumbName(route), url: route.path}
             ]),
             generateArticleSchema(route)
         ];
@@ -94,11 +110,12 @@ export const buildSchemas = (route) => {
 
     // Một mẫu thiệp
     if (route.template) {
+        const images = route.images?.length ? route.images : [resolveOgImage(route.image).url];
         return [
             generateBreadcrumbSchema([
-                {name: translate('common.home'), url: '/'},
-                {name: translate('nav.templates'), url: seoConfigs.templates.path},
-                {name: route.headline, url: route.path}
+                homeCrumb(),
+                {name: seoConfigs.templates.breadcrumb, url: seoConfigs.templates.path},
+                {name: crumbName(route), url: route.path}
             ]),
             {
                 '@context': 'https://schema.org',
@@ -106,8 +123,10 @@ export const buildSchemas = (route) => {
                 name: route.headline,
                 description: route.description,
                 url: toAbsoluteUrl(route.path),
-                image: resolveOgImage(route.image).url,
+                image: images.map((image) => toAbsoluteUrl(image)),
                 inLanguage: SITE.lang,
+                ...(route.categories?.length ? {genre: route.categories} : {}),
+                ...(route.features?.length ? {keywords: route.features.join(', ')} : {}),
                 creator: {'@id': organizationSchema['@id']}
             }
         ];
@@ -115,13 +134,21 @@ export const buildSchemas = (route) => {
 
     // Trang chủ
     if (route.path === '/') {
-        return [organizationSchema, websiteSchema, faqSchema()];
+        return [organizationSchema, websiteSchema, serviceSchema(), faqSchema()];
     }
 
-    const breadcrumb = generateBreadcrumbSchema([
-        {name: translate('common.home'), url: '/'},
-        {name: route.title, url: route.path}
-    ]);
+    const breadcrumb = generateBreadcrumbSchema([homeCrumb(), {name: crumbName(route), url: route.path}]);
+
+    // Kho mẫu thiệp: liệt kê các mẫu để công cụ tìm kiếm thấy đủ trang con
+    if (route.path === seoConfigs.templates.path && route.items?.length) {
+        return [
+            breadcrumb,
+            generateItemListSchema({
+                name: route.title,
+                items: route.items.map((item) => ({name: item.headline, url: item.path}))
+            })
+        ];
+    }
 
     if (route.path === seoConfigs.pricing.path) return [breadcrumb, faqSchema()];
 

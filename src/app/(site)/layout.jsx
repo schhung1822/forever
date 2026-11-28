@@ -8,6 +8,11 @@ import { SITE, seoConfigs } from '@/views/seo-configs.js';
 // Để trống thì không nạp gtag - tránh đổ số liệu của Forever vào tài khoản GA của website khác.
 const GA_ID = process.env.NEXT_PUBLIC_GA_ID || '';
 
+// Mã xác minh chủ sở hữu website với Google Search Console / Bing Webmaster Tools (xem .env.example).
+// Để trống thì không in thẻ meta xác minh.
+const GOOGLE_VERIFICATION = process.env.GOOGLE_SITE_VERIFICATION || '';
+const BING_VERIFICATION = process.env.BING_SITE_VERIFICATION || '';
+
 export const viewport = {
     themeColor: SITE.themeColor
 };
@@ -18,6 +23,10 @@ export const metadata = {
     title: { absolute: seoConfigs.home.title },
     description: seoConfigs.home.description,
     applicationName: SITE.siteName,
+    verification: {
+        ...(GOOGLE_VERIFICATION ? { google: GOOGLE_VERIFICATION } : {}),
+        ...(BING_VERIFICATION ? { other: { 'msvalidate.01': BING_VERIFICATION } } : {})
+    },
     icons: {
         icon: [
             { url: '/assets/images/brand/favicon-32.png', sizes: '32x32', type: 'image/png' },

@@ -7,10 +7,12 @@ import { useI18n } from '../i18n';
 import { CONTACT, phoneHref } from '../data/site';
 import OrderForm from '../components/wedding/OrderForm.jsx';
 import FaqSection from '../components/home/FaqSection.jsx';
-import { DiagonalBands, FacebookIcon, MessengerIcon, Reveal, SectionHeading, ThreadsIcon, TikTokIcon, ZaloIcon } from '../components/wedding/ui.jsx';
+import { DiagonalBands, FacebookIcon, InstagramIcon, MessengerIcon, Reveal, SectionHeading, ThreadsIcon, TikTokIcon, ZaloIcon } from '../components/wedding/ui.jsx';
 
 export default function Contact() {
     const { t } = useI18n();
+    // Email dài: trên màn hình hẹp cho xuống dòng ngay trước "@" thay vì ngắt giữa chữ
+    const [emailUser, emailDomain] = CONTACT.email.split('@');
 
     const channels = [
         CONTACT.messenger && {
@@ -29,6 +31,10 @@ export default function Contact() {
             key: 'tiktok', href: CONTACT.tiktok, title: t('common.tiktok'),
             description: t('contact.tiktokDescription'), icon: <TikTokIcon className="h-5 w-5" />, external: true
         },
+        CONTACT.instagram && {
+            key: 'instagram', href: CONTACT.instagram, title: t('common.instagram'),
+            description: t('contact.instagramDescription'), icon: <InstagramIcon className="h-[22px] w-[22px]" />, external: true
+        },
         CONTACT.threads && {
             key: 'threads', href: CONTACT.threads, title: t('common.threads'),
             description: t('contact.threadsDescription'), icon: <ThreadsIcon className="h-5 w-5" />, external: true
@@ -38,7 +44,7 @@ export default function Contact() {
             description: t('contact.phoneDescription'), icon: <Phone className="h-5 w-5" />
         },
         CONTACT.email && {
-            key: 'email', href: `mailto:${CONTACT.email}`, title: CONTACT.email,
+            key: 'email', href: `mailto:${CONTACT.email}`, title: <>{emailUser}<wbr />@{emailDomain}</>,
             description: t('contact.emailDescription'), icon: <Mail className="h-5 w-5" />
         },
         CONTACT.address && {
@@ -71,7 +77,7 @@ export default function Contact() {
                                                 {channel.icon}
                                             </span>
                                             <span className="min-w-0 flex-1">
-                                                <span className="block truncate font-display text-[16px] font-bold text-ink">{channel.title}</span>
+                                                <span className="block font-display text-[16px] font-bold leading-snug text-ink [overflow-wrap:anywhere]">{channel.title}</span>
                                                 <span className="mt-0.5 block text-[13.5px] leading-snug text-ink-soft">{channel.description}</span>
                                             </span>
                                             {channel.href && <ArrowUpRight className="h-4 w-4 flex-none text-ink-muted transition-transform duration-300 group-hover:rotate-12 group-hover:text-brand-600" />}

@@ -3,7 +3,7 @@ import React from 'react';
 import { ChevronRight, Mail, MapPin, Phone } from 'lucide-react';
 import { Link, useI18n } from '../i18n';
 import { BRAND, CONTACT, phoneHref } from '../data/site';
-import { FacebookIcon, MessengerIcon, ThreadsIcon, TikTokIcon, ZaloIcon } from './wedding/ui.jsx';
+import { FacebookIcon, InstagramIcon, MessengerIcon, ThreadsIcon, TikTokIcon, ZaloIcon } from './wedding/ui.jsx';
 
 const EXPLORE_LINKS = [
     { key: 'templates', to: '/mau-thiep' },
@@ -35,6 +35,7 @@ const Footer = () => {
     const socials = [
         { key: 'facebook', href: CONTACT.facebook, label: t('common.facebook'), icon: <FacebookIcon /> },
         { key: 'tiktok', href: CONTACT.tiktok, label: t('common.tiktok'), icon: <TikTokIcon className="h-[18px] w-[18px]" /> },
+        { key: 'instagram', href: CONTACT.instagram, label: t('common.instagram'), icon: <InstagramIcon /> },
         { key: 'threads', href: CONTACT.threads, label: t('common.threads'), icon: <ThreadsIcon className="h-[18px] w-[18px]" /> },
         { key: 'messenger', href: CONTACT.messenger, label: t('common.chatMessenger'), icon: <MessengerIcon /> },
         { key: 'zalo', href: CONTACT.zalo, label: t('common.chatZalo'), icon: <ZaloIcon /> }
@@ -91,8 +92,8 @@ const Footer = () => {
                             )}
                             {CONTACT.email && (
                                 <li>
-                                    <a href={`mailto:${CONTACT.email}`} className="inline-flex items-center gap-2 hover:text-white">
-                                        <Mail className="h-4 w-4 text-brand-300" />{CONTACT.email}
+                                    <a href={`mailto:${CONTACT.email}`} className="inline-flex items-center gap-2 [overflow-wrap:anywhere] hover:text-white">
+                                        <Mail className="h-4 w-4 flex-none text-brand-300" />{CONTACT.email}
                                     </a>
                                 </li>
                             )}

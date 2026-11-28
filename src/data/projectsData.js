@@ -23,6 +23,15 @@ export const getProjectCategories = (project) => {
     return project.category ? [project.category] : [];
 };
 
+// Phong cách KHÔNG phải thiệp cưới (vd mẫu "Bé Yêu" - thiệp sinh nhật, thôi nôi). Tiêu đề trang, thẻ H1 và
+// mô tả SEO của các mẫu này ghi "thiệp mời online" thay cho "thiệp cưới online" để không sai nội dung.
+const NON_WEDDING_CATEGORIES = ['sinh nhật', 'thôi nôi', 'đầy tháng', 'tân gia', 'sự kiện'];
+
+export const isWeddingTemplate = (project) =>
+    !getProjectCategories(project).some((category) =>
+        NON_WEDDING_CATEGORIES.includes(String(category).trim().toLowerCase())
+    );
+
 export const getProjectFilters = (projects) => {
     const categories = Array.from(
         new Set(projects.flatMap((project) => getProjectCategories(project)))

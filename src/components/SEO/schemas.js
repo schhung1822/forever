@@ -17,6 +17,7 @@ export const organizationSchema = {
     image: toAbsoluteUrl(DEFAULT_OG_IMAGE.url),
     description: SITE.description,
     sameAs: SITE.socialProfiles,
+    ...(SITE.email ? {email: SITE.email} : {}),
     address: {
         '@type': 'PostalAddress',
         addressLocality: 'Hà Nội',
@@ -69,6 +70,20 @@ export const generateBreadcrumbSchema = (items) => ({
         position: index + 1,
         name: item.name,
         item: toAbsoluteUrl(item.url)
+    }))
+});
+
+/** Danh sách các trang con của một trang tổng hợp (vd kho mẫu thiệp): nhận [{name, url}]. */
+export const generateItemListSchema = ({name, items = []}) => ({
+    '@context': 'https://schema.org',
+    '@type': 'ItemList',
+    name,
+    numberOfItems: items.length,
+    itemListElement: items.map((item, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: item.name,
+        url: toAbsoluteUrl(item.url)
     }))
 });
 

@@ -164,6 +164,16 @@ export const ThreadsIcon = ({ className = 'w-5 h-5' }) => (
     </svg>
 );
 
+export const InstagramIcon = ({ className = 'w-5 h-5' }) => (
+    <svg viewBox="0 0 24 24" className={className} fill="currentColor" aria-hidden="true">
+        <path
+            fillRule="evenodd"
+            clipRule="evenodd"
+            d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2Zm0 1.9a3.6 3.6 0 0 0-3.6 3.6v9a3.6 3.6 0 0 0 3.6 3.6h9a3.6 3.6 0 0 0 3.6-3.6v-9a3.6 3.6 0 0 0-3.6-3.6h-9ZM12 7.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8Zm0 1.8a3.1 3.1 0 1 0 0 6.2 3.1 3.1 0 0 0 0-6.2Zm5.4-3.5a1.2 1.2 0 1 1 0 2.4 1.2 1.2 0 0 1 0-2.4Z"
+        />
+    </svg>
+);
+
 /** Chữ "Zalo" trong ô bo tròn - đủ nhận diện mà không cần nhúng logo. */
 export const ZaloIcon = ({ className = 'w-5 h-5' }) => (
     <svg viewBox="0 0 24 24" className={className} aria-hidden="true">

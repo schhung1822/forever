@@ -4,6 +4,8 @@
 
 import {markdownExcerpt} from '../utils/markdownExcerpt.js';
 import {CONTACT, SOCIAL_PROFILES} from '../data/site.js';
+import {isWeddingTemplate} from '../data/projectsData.js';
+import {translate} from '../i18n/translate.js';
 
 // Tên miền của website: khai báo NEXT_PUBLIC_SITE_URL trong .env.local / Vercel (xem .env.example).
 // Trên Vercel nếu chưa khai báo thì next.config.mjs tự lấy tên miền production của project.
@@ -20,7 +22,8 @@ export const SITE = {
     themeColor: '#FB4684',
     // Kênh mạng xã hội khai báo ở src/data/site.js
     facebook: CONTACT.facebook,
-    socialProfiles: SOCIAL_PROFILES, // fanpage, TikTok, Threads... -> `sameAs` trong JSON-LD
+    socialProfiles: SOCIAL_PROFILES, // fanpage, TikTok, Threads, Instagram -> `sameAs` trong JSON-LD
+    email: CONTACT.email,
     logo: '/assets/images/brand/logo.png',
     description:
         'Forever thiết kế thiệp cưới online: album ảnh, đếm ngược ngày cưới, bản đồ chỉ đường, xác nhận tham dự và mừng cưới qua mã QR - gửi lời mời chỉ bằng một đường link.'
@@ -51,10 +54,15 @@ export const resolveOgImage = (image) => {
     return {...image, url: toAbsoluteUrl(image.url), alt: image.alt || DEFAULT_OG_IMAGE.alt};
 };
 
+// Mỗi trang:
+//   title       - thẻ <title>: từ khoá chính đứng đầu, tên thương hiệu ở cuối, nên dưới ~60 ký tự
+//   description - đoạn mô tả hiện dưới tiêu đề trên Google, nên trong khoảng 120 - 160 ký tự
+//   breadcrumb  - tên ngắn của trang trong đường dẫn (breadcrumb) hiện trên kết quả tìm kiếm
 export const seoConfigs = {
     home: {
         path: '/',
-        title: 'Forever - Thiệp cưới online | Kể chuyện tình yêu của bạn',
+        breadcrumb: 'Trang chủ',
+        title: 'Thiệp cưới online đẹp, gửi qua một đường link | Forever',
         description: SITE.description,
         keywords:
             'thiệp cưới online, thiệp cưới điện tử, thiệp mời đám cưới online, website cưới, mẫu thiệp cưới online đẹp, làm thiệp cưới online, forever',
@@ -63,7 +71,8 @@ export const seoConfigs = {
     },
     templates: {
         path: '/mau-thiep',
-        title: 'Mẫu thiệp cưới online đẹp | Forever',
+        breadcrumb: 'Mẫu thiệp',
+        title: 'Mẫu thiệp cưới online đẹp, dễ tuỳ chỉnh | Forever',
         description:
             'Kho mẫu thiệp cưới online của Forever: lãng mạn, tối giản, truyền thống, sang trọng... Mẫu nào cũng chỉnh được màu sắc, hình ảnh và nội dung theo đám cưới của bạn.',
         keywords: 'mẫu thiệp cưới online, mẫu thiệp cưới đẹp, thiệp cưới điện tử, thiệp cưới hiện đại, thiệp cưới truyền thống',
@@ -72,16 +81,18 @@ export const seoConfigs = {
     },
     pricing: {
         path: '/bang-gia',
-        title: 'Bảng giá thiệp cưới online | Forever',
+        breadcrumb: 'Bảng giá',
+        title: 'Bảng giá thiệp cưới online, thanh toán một lần | Forever',
         description:
-            'Bảng giá các gói thiệp cưới online của Forever cùng quyền lợi chi tiết: album ảnh, đếm ngược, bản đồ, xác nhận tham dự, mừng cưới qua mã QR.',
+            'Bảng giá làm thiệp cưới online tại Forever: các gói thiệp cùng quyền lợi chi tiết - album ảnh, đếm ngược, bản đồ, xác nhận tham dự, mừng cưới qua mã QR. Không phí ẩn.',
         keywords: 'giá thiệp cưới online, bảng giá thiệp cưới điện tử, làm thiệp cưới online giá bao nhiêu',
         priority: 0.9,
         changefreq: 'monthly'
     },
     about: {
         path: '/about',
-        title: 'Về Forever - Studio thiệp cưới online',
+        breadcrumb: 'Giới thiệu',
+        title: 'Về Forever - Studio thiết kế thiệp cưới online',
         description:
             'Forever là studio thiết kế thiệp cưới online. Chúng mình giúp các cặp đôi gửi lời mời trọn vẹn và kể câu chuyện tình yêu theo cách riêng.',
         keywords: 'forever thiệp cưới online, giới thiệu forever, studio thiệp cưới online',
@@ -90,15 +101,17 @@ export const seoConfigs = {
     },
     news: {
         path: '/news',
-        title: 'Cẩm nang cưới | Forever',
+        breadcrumb: 'Cẩm nang cưới',
+        title: 'Cẩm nang cưới: kinh nghiệm chuẩn bị đám cưới | Forever',
         description:
-            'Kinh nghiệm chuẩn bị đám cưới, cách viết lời mời cưới và mẹo dùng thiệp cưới online do Forever tổng hợp.',
+            'Cẩm nang cưới của Forever: kinh nghiệm chuẩn bị đám cưới, cách viết lời mời cưới qua tin nhắn và mẹo dùng thiệp cưới online để hai bạn nhàn hơn trước ngày vui.',
         keywords: 'cẩm nang cưới, kinh nghiệm cưới, lời mời đám cưới, chuẩn bị đám cưới, thiệp cưới online',
         priority: 0.7,
         changefreq: 'weekly'
     },
     contact: {
         path: '/contact',
+        breadcrumb: 'Liên hệ',
         title: 'Liên hệ đặt thiệp cưới online | Forever',
         description:
             'Liên hệ Forever để xem thêm mẫu, nhận tư vấn miễn phí và đặt thiệp cưới online cho ngày trọng đại của bạn.',
@@ -108,6 +121,7 @@ export const seoConfigs = {
     },
     privacy: {
         path: '/chinh-sach-bao-mat',
+        breadcrumb: 'Chính sách bảo mật',
         title: 'Chính sách bảo mật | Forever',
         description:
             'Chính sách bảo mật của Forever: cách chúng tôi thu thập, sử dụng, lưu trữ và bảo vệ thông tin, hình ảnh của khách hàng.',
@@ -138,14 +152,34 @@ export const getTemplateSeo = (template) => {
     const text = template.content?.vi || {};
     const name = text.name || template.id;
     const categories = Array.isArray(template.category) ? template.category : [template.category].filter(Boolean);
+    const features = (template.technologies || []).map((item) => String(item).trim()).filter(Boolean);
+    const slides = (template.slides || []).filter(Boolean);
+
+    // Câu tóm tắt của mẫu thường chỉ ~70 ký tự -> nối thêm các tính năng chính cho đủ một đoạn mô tả
+    // (Google hiện khoảng 150 - 160 ký tự; phần dài hơn tự được cắt bằng dấu "...").
+    const summary = String(text.summary || text.description || '').trim();
+    // Mẫu sinh nhật, thôi nôi... không phải thiệp cưới -> không ghi "thiệp cưới" / "đám cưới" vào tiêu đề, mô tả
+    const wedding = isWeddingTemplate(template);
+    const label = translate(wedding ? 'projects.detail.namePrefix' : 'projects.detail.namePrefixOther');
+    const featureLine = features.length
+        ? `Có ${features.slice(0, 3).join(', ').toLowerCase()} - tuỳ chỉnh theo ${wedding ? 'đám cưới' : 'buổi tiệc'} của bạn.`
+        : '';
+    const description = [summary, featureLine].filter(Boolean).join(' ') || seoConfigs.templates.description;
+    const keywords = wedding
+        ? [`mẫu thiệp cưới ${name}`, 'mẫu thiệp cưới online', 'thiệp cưới online', ...categories]
+        : [`mẫu thiệp ${name}`, 'mẫu thiệp mời online', 'thiệp mời online', ...categories];
 
     return {
         path: `/mau-thiep/${template.id}`,
-        title: `Mẫu thiệp cưới online ${name} | ${SITE.name}`,
-        headline: name,
-        description: text.summary || text.description || seoConfigs.templates.description,
-        keywords: [`mẫu thiệp ${name}`, 'thiệp cưới online', ...categories].join(', '),
-        image: template.slides?.[0] ? {url: template.slides[0], alt: `Mẫu thiệp cưới online ${name}`} : null,
+        title: `${label} ${name} | ${SITE.name}`,
+        headline: `${label} ${name}`,
+        breadcrumb: name,
+        description,
+        keywords: keywords.join(', '),
+        image: slides[0] ? {url: slides[0], alt: `${label} ${name}`} : null,
+        images: slides, // mọi màn hình của mẫu - dùng cho sitemap ảnh và JSON-LD
+        categories,
+        features,
         template: true,
         priority: 0.7,
         changefreq: 'monthly'
@@ -171,6 +205,7 @@ export const getNewsSeo = (news) => {
         path: `/news/${news.slug}-${news.id}`,
         title: `${news.title} | ${SITE.name}`,
         headline: news.title,
+        breadcrumb: news.title,
         description,
         keywords: tags.join(', '),
         image: news.thumbnail ? {url: news.thumbnail, alt: news.title} : null,
